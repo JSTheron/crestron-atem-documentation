@@ -28,10 +28,10 @@ Use a compatible ATEM switcher.
 | SuperSource support | ATEM models |
 | --- | --- |
 | Yes – multi-window layouts and scenarios | 2 M/E Constellation HD and 4K<br>4 M/E Constellation HD, 4K and 8K<br>Mini Extreme<br>Mini Extreme ISO G2<br>SDI Extreme ISO |
-| No – full-screen switching only | Mini Pro<br>Mini Pro ISO<br>SDI<br>SDI Pro ISO<br>1 M/E Constellation HD and 4K |
+| No – full-screen switching only | 1 M/E Constellation HD and 4K<br>Mini Pro<br>Mini Pro ISO<br>SDI<br>SDI Pro ISO |
 
 > [!NOTE]
-> The list of ATEM models is not comprehensive and other models with SuperSouce support may work.
+> The list of ATEM models is not comprehensive and other models with SuperSouce support may work (e.g. ATEM 2 M/E Production Studio 4K).
 
 ### 1.2. Configure the ATEM
 
