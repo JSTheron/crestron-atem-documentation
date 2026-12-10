@@ -73,25 +73,32 @@ Use a compatible ATEM switcher.
    
 ### 1.3. Configure Automate VX
 
-1. In the Automate VX web interface, open the **Advanced** tab.
-   <details>
-     <summary>Automate VX Web UI - Advanced Tab</summary>
+1. Enable ATEM as a production switcher.
 
-     ![Automate VX Web UI Advanced Tab](assets/screenshots/screenshot-automatevx-01.png)
-   </details>
-3. Enable ATEM as a production switcher.
-4. Enter the ATEM IP address and output number (1 for Mix Effects 1, 2 for Mix Effects 2, etc.).
-5. Verify that the physical ATEM inputs correspond to the camera numbers in the **room design**.
-   - Camera 1 connects to Input 1, Camera 2 to Input 2, etc.
-   - In the web interface, open **Cameras**, select each camera and verify the image on the ATEM video output.
-   - Use PTZ controls where needed to be sure the correct camera is shown (camera must have the correct IP address configured in the room design)
+   1. In the Automate VX web interface, open the **Advanced** tab.
 
-<details>
-  <summary>Automate VX Web UI - Cameras Tab</summary>
+      <details>
+        <summary>Automate VX Web UI - Advanced Tab</summary>
 
-  ![Automate VX Web UI Cameras Tab](assets/screenshots/screenshot-automatevx-02.png)
-</details>
-   
+        ![Automate VX Web UI Advanced Tab](assets/screenshots/screenshot-automatevx-01.png)
+      </details>
+
+   2. Tick the **Enable ATEM** checkbox.
+   3. Enter the ATEM IP address and output number (1 for Mix Effects 1, 2 for Mix Effects 2, etc.).
+
+2. Match each camera's physical ATEM input to its number in the **room design** (Camera 1 to Input 1, Camera 2 to Input 2, etc.).
+
+   1. In the Automate VX web interface, open the **Cameras** tab.
+
+      <details>
+        <summary>Automate VX Web UI - Cameras Tab</summary>
+
+        ![Automate VX Web UI Cameras Tab](assets/screenshots/screenshot-automatevx-02.png)
+      </details>
+      
+   3. Select each camera and check the ATEM video output to ensure the correct camera is shown.
+   4. Nudge with PTZ controls if needed to identify the unit (camera must have the correct IP address configured in the room design).
+
 ## 2. Switching behaviour
 
 ### 2.1. Understanding SuperSource
@@ -101,6 +108,7 @@ SuperSource is an ATEM input that composites up to four video windows, known as 
 - Each box can be enabled or disabled independently.
 - Box 1 is at the top of the stacking order; Box 4 is at the bottom. If Box 1 overlaps Box 2, Box 1 appears in front.
 - Configure box position and size in ATEM Software Control under **Palettes → SuperSource → Presets**.
+- Preview changes to box position and size by viewing the video output of the ATEM switcher (HDMI or SDI output).
 
 <details>
   <summary>ATEM Software Control - Palettes - SuperSource</summary>
