@@ -119,15 +119,18 @@ SuperSource is an ATEM input that composites up to four video windows, known as 
 
 ### 2.2. SuperSource and direct switching
 
-| Switching method | Automate VX behaviour |
-| --- | --- |
-| SuperSource switching | Selects the input named `SuperSource` on Mix Effects (M/E) 1 and updates the sources of the dynamic boxes used by the active layout. |
-| Direct full-screen switching | Selects the corresponding camera input directly on the configured M/E output. Used for M/E 2 onwards, legacy Automate VX versions and ATEM models without SuperSource support. |
+| Switching method | Automate VX behaviour | Usage |
+| --- | --- | --- |
+| SuperSource switching | Selects the input named `SuperSource` and updates the sources of the dynamic boxes used by the active layout. | Mix Effects (M/E) 1. | 
+| Direct full-screen switching | Selects the corresponding camera input directly. | Mix Effects (M/E) 2/3/4.<br>ATEM models without SuperSource support.<br>[Legacy Automate VX versions.](#111-automate-vx) |
 
-For example, selecting Camera 1 in the Automate VX web interface:
+For example, selecting Camera 1 in the Automate VX web interface when in full-screen layout:
 
 - **SuperSource:** Selects `SuperSource` on M/E 1. In the default full-screen layout, only Box 2 is enabled, so its source changes to `Camera 1`.
 - **Direct switching:** Selects `Camera 1` on the configured M/E output.
+
+> [!NOTE]
+> The switching method is not configurable. Automate VX will always use SuperSource where available.
 
 ### 2.3. Multiple M/E outputs
 
