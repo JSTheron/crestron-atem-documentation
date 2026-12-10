@@ -1,0 +1,421 @@
+# Crestron Automate VX – ATEM Integration
+
+This guide covers configuration, switching behaviour, layouts and setup scenarios for integrating Blackmagic Design ATEM video switchers with Crestron Automate VX.
+
+## 1. Getting started
+
+### 1.1. Requirements
+
+Compatibility information is based on Automate VX version 6.7.
+
+#### Automate VX
+
+| Version | Supported functionality |
+| --- | --- |
+| 6.3.0.34 and earlier | Full-screen switching only. |
+| 6.4.0.49 and later | Conversation Mode, layouts and scenarios on ATEM models that support SuperSource. |
+
+#### ATEM Switchers software
+
+[Download](https://www.blackmagicdesign.com/uk/support/) and install a supported version of the ATEM Switchers software on Automate VX.
+
+- **10.3:** Officially tested version.
+- **10.4.1 and 11.0.0:** Successfully used by AFSG.
+
+#### ATEM models
+
+| SuperSource support | ATEM models |
+| --- | --- |
+| Yes – multi-window layouts and scenarios | 2 M/E Constellation HD and 4K; 4 M/E Constellation HD, 4K and 8K; Mini Extreme; Mini Extreme ISO G2; SDI Extreme ISO |
+| No – full-screen switching only | Mini Pro; Mini Pro ISO; SDI; SDI Pro ISO; 1 M/E Constellation HD and 4K |
+
+### 1.2. Configure the ATEM
+
+1. Connect the ATEM to your PC or Automate VX via USB.
+2. Open **ATEM Setup** and configure the ATEM with a static or reserved IP address.
+3. Open **ATEM Software Control**.
+4. Click the settings cog in the bottom-left corner, navigate to **Sources** and click **Reset** to restore the default source names.
+5. Under **Input**, verify that Input 1 is named `Camera 1`, Input 2 is named `Camera 2`, and so on.
+6. Under **Output**, verify that the SuperSource is named `SuperSource`. If the ATEM has multiple SuperSources, rename `SuperSource 1` to `SuperSource`.
+
+### 1.3. Configure Automate VX
+
+1. In the Automate VX web interface, open the **Advanced** tab.
+2. Enable ATEM as a production switcher.
+3. Enter the ATEM IP address and output number (1 for Mix Effects 1, 2 for Mix Effects 2, etc.).
+4. Verify that the physical ATEM inputs correspond to the camera numbers in the `.1brd` file.
+   - Camera 1 connects to Input 1, Camera 2 to Input 2, etc.
+   - In the web interface, open **Cameras**, select each camera and verify the image on the ATEM video output.
+
+## 2. Switching behaviour
+
+### 2.1. Understanding SuperSource
+
+SuperSource is an ATEM input that composites up to four video windows, known as Box 1 to Box 4.
+
+- Each box can be enabled or disabled independently.
+- Configure box position and size in ATEM Software Control under **Palettes → SuperSource → Presets**.
+- Box 1 is at the top of the stacking order; Box 4 is at the bottom. If Box 1 overlaps Box 2, Box 1 appears in front.
+
+### 2.2. SuperSource and direct switching
+
+| Switching method | Automate VX behaviour |
+| --- | --- |
+| SuperSource switching | Selects the input named `SuperSource` on Mix Effects (M/E) 1 and updates the sources of the dynamic boxes used by the active layout. |
+| Direct full-screen switching | Selects the corresponding camera input directly on the configured M/E output. Used for M/E 2 onwards, legacy Automate VX versions and ATEM models without SuperSource support. |
+
+For example, selecting Camera 1 in the Automate VX web interface:
+
+- **SuperSource:** Selects `SuperSource` on M/E 1. In the default full-screen layout, only Box 2 is enabled, so its source changes to `Camera 1`.
+- **Direct switching:** Selects `Camera 1` on the configured M/E output.
+
+### 2.3. Multiple M/E outputs
+
+The number of Mix Effects (M/E) outputs depends on the ATEM model. For example, 2 M/E and 4 M/E models provide two and four M/E outputs respectively.
+
+Configure the M/E output that Automate VX controls in its web interface. Typically, this is output 1. However, multiple Automate VX units can control separate M/E outputs on a single ATEM, for example in a divisible room.
+
+**Integration limitation:** Only M/E 1 supports SuperSource switching through Automate VX. M/E 2 onwards support direct full-screen switching only and cannot use custom layouts or scenarios that require SuperSource.
+
+#### Example: four-way divisible room
+
+One ATEM with four M/E outputs and four IV-SAM-VX2 units:
+
+| Room | Output configured in Automate VX | ATEM switching behaviour |
+| --- | ---: | --- |
+| Room 1 (primary) | 1 | M/E 1 – SuperSource; dynamically assigns Camera 1–40 to Box 1–4 as required |
+| Room 2 | 2 | M/E 2 – direct switching between Camera 1–40 |
+| Room 3 | 3 | M/E 3 – direct switching between Camera 1–40 |
+| Room 4 | 4 | M/E 4 – direct switching between Camera 1–40 |
+
+Camera capacity depends on the ATEM model.
+
+#### Configuration tips
+
+- Keep camera numbers consistent across room designs and room configurations. Mark unused cameras as **Generic**.
+- To recall corresponding Wirecast and ATEM scenarios together, use exactly the same scenario name in both.
+
+## 3. ATEM compared with Wirecast
+
+
+| Feature | ATEM | Wirecast | Use case or limitation |
+| --- | --- | --- | --- |
+| Video latency | 0 ms | Approximately 400 ms | Local video feeds and self-view where latency is critical. |
+| Camera capacity | Up to 40 SDI cameras | Up to 7 SDI or 12 NDI cameras, plus 1 USB camera | Larger deployments. For SDI-based ATEM systems, a wide-angle USB camera such as the Huddly L1 requires an SDI alternative or USB-to-SDI conversion. |
+| Outputs | Multiple M/E outputs, model-dependent | Single output | One ATEM can feed multiple rooms. Only M/E 1 supports SuperSource layouts and scenarios through Automate VX. |
+| Multi-camera composition | Up to 4 cameras | Up to 12 cameras | Multi-camera layouts and scenarios, including PTZ overrides. ATEM Live View shows only the primary and secondary cameras for the selected virtual microphone; Wirecast's Z layout shows up to 12 cameras. |
+| Video output preview | Physical HDMI or SDI monitor required | Preview within Wirecast | Camera verification during commissioning. |
+| Titling | Not supported by the integration | Up to 2 titles in Conversation Mode | Participant names from discussion systems and **Setup Titling** during commissioning to identify the active virtual microphone. |
+| Transitions | Cut only | Cut, fade/dissolve, wipe and motion effects | Alternative shot transitions. |
+| Non-camera sources | Physical ATEM inputs and Media Player graphics | Web pages, screen captures and other sources | Content triggered by a virtual microphone or scenario. The ATEM integration cannot directly switch to a web page or screen capture. These would have to come from a dedicated source via one of the SDI inputs. |
+
+## 4. Default ATEM layouts
+
+Automate VX includes predefined ATEM layouts in `Layouts.xml` under the folder `C:\Program Files\1Beyond\ATEM Layouts`. When a layout is recalled, Automate VX sends the corresponding XML configuration to the ATEM to configure the SuperSource boxes, including their size, position and source.
+
+The supplied layouts are ready to use. After enabling ATEM, recall layout A, B or C in Automate VX. To modify them or create additional layouts, see [Custom ATEM layouts](#5-custom-atem-layouts).
+
+Where supplied, each layout sample ZIP contains:
+
+- `.xml` – configuration sent by Automate VX to the ATEM.
+- `.txt` – configuration that can be pasted into the [H2R ATEM layout builder](https://layouts.heretorecord.com/build/) to preview the layout without a connected ATEM.
+- `.png` – image of the H2R preview.
+
+
+### 4.1. Static and dynamic sources
+
+- **Static source:** Remains assigned to a specified camera. Layout B uses Camera 1; layout C uses Camera 2.
+- **Dynamic source:** Changes to the selected or tracked speaker camera when Autoswitch is active.
+- **Camera-specific override:** Uses an alternative composition for a particular camera to prevent duplication within a layout, for example `B_1.xml` and `C_2.xml`.
+
+The tables below list the enabled SuperSource boxes, their configured starting sources, positions (X and Y) and size (scale). All unlisted boxes are disabled.
+
+### 4.2. Layout A – Full-screen
+
+#### `A.xml`
+
+**Wirecast equivalent:** `A_Cam 1` to `A_Cam 12`
+
+Displays the selected or tracked speaker camera full-screen.
+
+| Box | Source | X | Y | Size |
+| --- | --- | ---: | ---: | ---: |
+| Box 2 (full-screen) | Dynamic (initially Camera 1) | 0.00 | 0.00 | 1.00 |
+
+#### `A_CONVERSATION.xml` – Side-by-side
+
+**Wirecast equivalent:** `A_Cam 1_2` to `A_Cam 11_12`
+
+Displays the first two tracked speakers in the queue when Conversation Mode or Push to Talk (PTT) mode is enabled in layout A.
+
+| Box | Source | X | Y | Size |
+| --- | --- | ---: | ---: | ---: |
+| Box 2 (right) | Dynamic (initially black) | 8.00 | 0.00 | 0.51 |
+| Box 3 (left) | Dynamic (initially black) | -8.00 | 0.00 | 0.51 |
+
+### 4.3. Layout B – Q&A
+
+#### `B.xml`
+
+**Wirecast equivalent:** `B_Cam 1` to `B_Cam 12`
+
+Displays Camera 1 (typically the presenter tracking camera) on the left and the tracked speaker on the right.
+
+| Box | Source | X | Y | Size |
+| --- | --- | ---: | ---: | ---: |
+| Box 2 (right) | Dynamic (initially Camera 2) | 8.00 | 0.00 | 0.51 |
+| Box 3 (left) | Static – Camera 1 | -8.00 | 0.00 | 0.51 |
+
+#### `B_1.xml` – Camera 1 override
+
+**Wirecast equivalent:** `B_Cam 1`
+
+Displays Camera 1 full-screen when selected, preventing it from appearing twice in the Q&A layout.
+
+| Box | Source | X | Y | Size |
+| --- | --- | ---: | ---: | ---: |
+| Box 2 (full-screen) | Static – Camera 1 | 0.00 | 0.00 | 1.00 |
+
+### 4.4. Layout C – Picture-in-picture (PiP)
+
+#### `C.xml`
+
+**Wirecast equivalent:** `C_Cam 1` to `C_Cam 12`
+
+Displays the tracked speaker full-screen with Camera 2 in a persistent PiP window. Camera 2 is typically a room overview or tracking camera.
+
+| Box | Source | X | Y | Size |
+| --- | --- | ---: | ---: | ---: |
+| Box 1 (bottom-right PiP) | Static – Camera 2 | 11.00 | -6.00 | 0.30 |
+| Box 2 (full-screen) | Dynamic (initially Camera 1) | 0.00 | 0.00 | 1.00 |
+
+#### `C_2.xml` – Camera 2 override
+
+**Wirecast equivalent:** `C_Cam 2`
+
+Displays Camera 2 full-screen when selected, preventing it from appearing both as the main image and in the PiP window.
+
+| Box | Source | X | Y | Size |
+| --- | --- | ---: | ---: | ---: |
+| Box 2 (full-screen) | Static – Camera 2 | 0.00 | 0.00 | 1.00 |
+
+## 5. Custom ATEM layouts
+
+You can replace the default layouts or add custom layouts using letters D–Y. Layout Z is reserved.
+
+### 5.1. Edit or replace a layout
+
+1. Recall the layout to be modified in the Automate VX web interface. This sends its SuperSource box configuration to the ATEM.
+2. In ATEM Software Control, navigate to **Palettes → SuperSource → Presets → Box Control**.
+3. Enable or disable the boxes as required and adjust their source, position and size.
+4. Select **File → Save As**.
+5. Enter a temporary file name, leave all items selected and click **Save**.
+6. In Windows File Explorer, rename the exported XML file to match the layout, e.g. `A.xml`.
+7. In the Automate VX web interface, click the settings cog and open the **General** tab.
+8. Click **Upload Layout** and select the XML file. The button displays the number of selected files.
+9. Click **Save Config** at the bottom of the page.
+
+Automate VX parses each XML file and, if no errors are detected, adds its configuration to `Layouts.xml`.
+
+### 5.2. Edit a Conversation Mode or PTT layout
+
+Follow the [layout editing procedure](#51-edit-or-replace-a-layout), using the suffix `_CONVERSATION` before the `.xml` extension.
+
+For example, to customise the side-by-side composition for layout A:
+
+1. Recall layout A and activate Conversation Mode.
+2. In ATEM Software Control, adjust the size and position of Box 2 (right) and Box 3 (left).
+3. Export the configuration as `A_CONVERSATION.xml`.
+4. Upload it and click **Save Config**.
+
+The custom composition is recalled when two virtual microphones are active and Conversation Mode is triggered.
+
+### 5.3. Edit a camera-specific override
+
+Follow the same layout editing procedure, adding an underscore and camera number before the `.xml` extension (e.g. `A_1.xml` for Camera 1 in layout A).
+
+#### Example: change the static presenter camera in layout B
+
+To use Camera 6 rather than Camera 1 as the static presenter camera:
+
+1. Edit `B.xml` so that Box 3 on the left always uses Camera 6.
+2. Remove the existing `B_1.xml` override so Camera 1 uses the standard Q&A layout.
+   - The web interface does not support individual layout deletion. Remove layouts until the unwanted override is removed, then re-upload any required layouts that were also removed.
+   - Alternatively, back up `Layouts.xml`, remove the `B_1` section in a text editor, then close and reopen `Automate VX.exe`.
+3. Create and upload `B_6.xml`, with only Box 2 enabled, set to Camera 6 at X = 0.00, Y = 0.00 and size = 1.00.
+4. Click **Save Config** when uploading through the web interface.
+
+When Camera 1 is selected, Camera 6 appears on the left and Camera 1 on the right. When Camera 6 is selected, it appears full-screen.
+
+### 5.4. Add a custom layout
+
+1. Configure the required boxes and export the XML using the [layout editing procedure](#51-edit-or-replace-a-layout).
+2. Rename the file using an available layout letter from D to Y, e.g. `D.xml`.
+3. In the Automate VX web interface, enter the layout name, upload the XML file and click **Save Config**.
+4. If required, upload a Conversation Mode layout (e.g. `D_CONVERSATION.xml`) with Box 2 and Box 3 configured.
+5. For camera-specific overrides, upload additional files named `D_x.xml`, where `x` is the camera number.
+
+### 5.5. SuperSource art and setup scenarios
+
+When using [native ATEM setup scenarios](#61-option-1--native-atem-setup-scenarios), set **Palettes → SuperSource → Art → Place In** to **Background** in all normal layouts, so the setup image does not overlay the camera image when a normal layout is recalled.
+
+### 5.6. Example D – Tracked speaker and room overview
+
+#### `D.xml`
+
+**Wirecast equivalent:** `D_Cam 1` to `D_Cam 12`
+
+Displays the tracked speaker above Camera 5 (the room overview camera).
+
+| Box | Source | X | Y | Size |
+| --- | --- | ---: | ---: | ---: |
+| Box 2 (top) | Dynamic (initially Camera 2) | 0.00 | 4.50 | 0.51 |
+| Box 3 (bottom) | Static – Camera 5 | 0.00 | -4.50 | 0.51 |
+
+#### `D_5.xml` – Camera 5 override
+
+**Wirecast equivalent:** `D_Cam 5`
+
+Displays Camera 5 full-screen when selected, including when it is used as the default shot, preventing duplicate images.
+
+| Box | Source | X | Y | Size |
+| --- | --- | ---: | ---: | ---: |
+| Box 2 (full-screen) | Static – Camera 5 | 0.00 | 0.00 | 1.00 |
+
+### 5.7. Example E – Tracked speaker and two static cameras
+
+#### `E.xml`
+
+**Wirecast equivalent:** `E_Cam 1` to `E_Cam 12`
+
+Displays the tracked speaker above two static camera images. The static cameras may be third-party cameras or Crestron cameras not used for Autoswitch in this layout. PTZ overrides can position compatible cameras for a fixed shot.
+
+This is useful when two cameras provide separate left and right room views instead of a single wide-angle room overview.
+
+| Box | Source | X | Y | Size |
+| --- | --- | ---: | ---: | ---: |
+| Box 2 (top centre) | Dynamic (initially Camera 1) | 0.00 | 4.50 | 0.50 |
+| Box 3 (bottom left) | Static – Camera 7 | -8.00 | -4.50 | 0.51 |
+| Box 4 (bottom right) | Static – Camera 8 | 8.00 | -4.50 | 0.51 |
+
+#### `E_7.xml` and `E_8.xml` – Camera 7 and Camera 8 overrides
+
+**Wirecast equivalents:** `E_Cam 7` and `E_Cam 8`, respectively.
+
+When either static camera is selected, disable the dynamic tracked-speaker box to prevent duplication. Both overrides display Camera 7 and Camera 8 below centre, using the same configuration. Alternatively, centre the two images vertically, as in layout B.
+
+| Box | Source | X | Y | Size |
+| --- | --- | ---: | ---: | ---: |
+| Box 3 (bottom left) | Static – Camera 7 | -8.00 | -4.50 | 0.51 |
+| Box 4 (bottom right) | Static – Camera 8 | 8.00 | -4.50 | 0.51 |
+
+
+## 6. ATEM setup scenarios
+
+Three approaches are available for displaying room setup images.
+
+| Option | Approach | Additional latency |
+| --- | --- | --- |
+| 1 | Native ATEM setup scenarios using SuperSource and Media Player graphics | No additional Wirecast latency |
+| 2 | Wirecast setup scenarios routed through an ATEM input | Approximately 400 ms on the Wirecast source |
+| 3 | Wirecast and ATEM outputs routed to a separate switcher | Approximately 400 ms on the Wirecast source |
+
+### 6.1. Option 1 – Native ATEM setup scenarios
+
+#### Overview
+
+ATEM Media Players display still images from the internal Media Pool. For example, the ATEM 2 M/E Studio Production 4K has two Media Players (MP1 and MP2) and a 32-image Media Pool.
+
+SuperSource can use Media Player 1 as a foreground art source to overlay a transparent setup image on a full-screen camera image in Box 2.
+
+The Media Pool contents are lost when the ATEM reboots. A 3rd party utility called Room Setup Loader can be used to restore the images when the administrator or Automate VX user logs in.
+
+#### Prepare setup images
+
+1. Create the setup images using the standard Wirecast procedure:
+   - Capture a snapshot of the camera image.
+   - Add red setup lines using an image editor and save them on a transparent background.
+   - Leave the camera in position, ready to save its PTZ override.
+
+#### Install and configure Room Setup Loader
+
+1. Download [Room Setup Loader](https://github.com/JSTheron/RoomSetupLoader) to the administrator account on Automate VX.
+2. Run the installer and enter the ATEM IP address.
+3. Configure the image folder and file name prefix, or accept the defaults:
+   - Image folder: `D:\Assets\ATEM` (recommended).
+   - File name prefix: `Setup_`.
+4. Copy the setup images to the configured folder:
+   - Use the configured prefix, e.g. `Setup_01.png`.
+   - The number specifies the Media Pool slot. For example, `Setup_10.png` is uploaded to slot 10.
+   - Image resolution must match the ATEM output resolution, e.g. 1920 × 1080 pixels.
+5. Log in to the administrator account again or reboot into the Automate VX user account to trigger the image upload.
+
+If the images are not uploaded, check the log files in `%PROGRAMDATA%`. A new log is generated each time the application runs and identifies issues such as missing images or unsuccessful ATEM connections.
+
+#### Configure SuperSource and export the scenario
+
+In ATEM Software Control:
+
+1. Navigate to **Palettes → SuperSource → Presets**.
+   - Enable Box 2 and disable all other boxes.
+   - Set **Source** to the camera used for the setup shot.
+   - Set X and Y to 0.00 and **Size** to 1.00.
+2. Navigate to **Palettes → SuperSource → Art**.
+   - **Fill Source:** Media Player 1
+   - **Key Source:** Media Player 1 Key
+   - **Place In:** Foreground
+   - **Pre Multiplied Key:** Enabled
+3. Navigate to **Media → MP1** and select the required setup image in the Media Pool (e.g. Still 1).
+4. Select **File → Save As**, then click **Select None**.
+5. Select **SuperSource** and **all Media Players**, then save the XML file.
+
+   > [!IMPORTANT]
+   > Select all Media Players, not just Media Player 1. Otherwise, Automate VX may produce an "object reference not set" error when the scenario is recalled.
+
+6. Rename the XML file in Windows File Explorer to match the scenario name, without spaces (e.g. `Setup1.xml`).
+
+#### Configure the scenario in Automate VX
+
+1. Open the **Scenario Editor** (clapperboard icon) in the Automate VX web interface.
+2. Enter the scenario name and select a room configuration containing the setup camera.
+3. Under **Output**, select **No Action** to avoid an error.
+4. Under **Layout**, select **No Action** to prevent a layout change from overriding the SuperSource art configuration.
+5. In the shot configuration, clear **No Action** and click **Upload Shot**. Select the exported XML file.
+6. Under **Camera Aiming**, with the camera in the correct position to match the setup image, save the PTZ override. Verify that the override is shown in green.
+7. Click **Save Scenario**.
+
+For each additional setup scenario, select the corresponding Media Pool still, update the camera source if necessary, export the XML and configure the scenario with its PTZ override.
+
+Ensure the normal layouts use **Background** art placement as described in [SuperSource art and setup scenarios](#55-supersource-art-and-setup-scenarios).
+
+### 6.2. Option 2 – Route Wirecast through the ATEM
+
+This approach creates setup shots in Wirecast and routes the Automate VX video output into an SDI input on the ATEM. The receiving device continues to use the ATEM output.
+
+1. Enable both ATEM and Wirecast in all applicable room configurations.
+2. Connect the Automate VX video output to an ATEM input and assign it a camera number (e.g. Camera 15).
+3. Configure a SuperSource shot using that input and export the XML file using the usual procedure.
+4. Rename the XML file to the scenario shot name, without spaces or extra characters (e.g. `UShapeSetup.xml`).
+5. In Wirecast, create a shot with the same name, excluding the extension (e.g. `UShapeSetup`).
+6. In the Automate VX Scenario Editor, upload the ATEM shot to the setup scenario.
+7. Use the PTZ controls to position the required cameras and save the scenario.
+8. Capture the setup image in Wirecast and add it to the corresponding Wirecast shot using the standard setup scenario procedure.
+9. Save the Wirecast project.
+
+When the scenario is recalled, Automate VX selects the ATEM input assigned to the Wirecast feed and recalls the matching Wirecast shot. The ATEM then sends the Wirecast output on its M/E 1 output.
+
+> [!NOTE]
+> The Wirecast feed adds approximately 400 ms of latency compared with the other SDI sources.
+
+### 6.3. Option 3 – Switch between ATEM and Wirecast externally
+
+This approach routes both the ATEM and Automate VX (Wirecast) outputs to a separate device capable of switching between them, such as a TriCaster Prizm.
+
+1. Connect the ATEM and Automate VX video outputs to separate inputs on the receiving device.
+2. Enable both ATEM and Wirecast in all applicable room configurations.
+3. Configure a room setup scenario using the standard Wirecast procedure.
+4. When the setup scenario is active, switch the receiving device to the Automate VX input, manually or programmatically. Wirecast displays the setup scenario.
+5. When the setup scenario is inactive, switch the receiving device back to the ATEM input.
+
+> [!NOTE]
+> The Wirecast output adds approximately 400 ms of latency compared with the ATEM SDI sources.
