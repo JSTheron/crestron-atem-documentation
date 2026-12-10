@@ -33,20 +33,61 @@ Compatibility information is based on Automate VX version 6.7.
 
 1. Connect the ATEM to your PC or Automate VX via USB.
 2. Open **ATEM Setup** and configure the ATEM with a static or reserved IP address.
-3. Open **ATEM Software Control**.
-4. Click the settings cog in the bottom-left corner, navigate to **Sources** and click **Reset** to restore the default source names.
-5. Under **Input**, verify that Input 1 is named `Camera 1`, Input 2 is named `Camera 2`, and so on.
-6. Under **Output**, verify that the SuperSource is named `SuperSource`. If the ATEM has multiple SuperSources, rename `SuperSource 1` to `SuperSource`.
+   <details>
+     <summary>ATEM Setup - Main Screen</summary>
 
+     ![ATEM Setup Network](assets/screenshots/screenshot-atem-setup-01.png)
+   </details>
+   <details>
+     <summary>ATEM Setup - IP Configuration</summary>
+
+     ![ATEM Setup IP](assets/screenshots/screenshot-atem-setup-02.png)
+   </details>
+
+
+3. Open **ATEM Software Control**.
+   <details>
+     <summary>ATEM Software Control - Main Screen</summary>
+
+     ![ATEM Software Control 01](assets/screenshots/screenshot-atem-software-control-01.png)
+   </details>
+
+5. Click the settings cog in the bottom-left corner, navigate to **Sources** and click **Reset** to restore the default source names.
+6. Under **Input**, verify that Input 1 is named `Camera 1`, Input 2 is named `Camera 2`, and so on.
+   <details>
+     <summary>ATEM Software Control - Input Tab</summary>
+
+     ![ATEM Software Control 02](assets/screenshots/screenshot-atem-software-control-02.png)
+   </details>
+
+8. Under **Output**, verify that the SuperSource is named `SuperSource`. If the ATEM has multiple SuperSources, rename `SuperSource 1` to `SuperSource`.
+   <details>
+     <summary>ATEM Software Control - Output Tab</summary>
+
+     ![ATEM Setup Network](assets/screenshots/screenshot-atem-software-control-03.png)
+   </details>
+   
 ### 1.3. Configure Automate VX
 
 1. In the Automate VX web interface, open the **Advanced** tab.
-2. Enable ATEM as a production switcher.
-3. Enter the ATEM IP address and output number (1 for Mix Effects 1, 2 for Mix Effects 2, etc.).
-4. Verify that the physical ATEM inputs correspond to the camera numbers in the `.1brd` file.
+   <details>
+     <summary>Automate VX Web UI - Advanced Tab</summary>
+
+     ![Automate VX Web UI Advanced Tab](assets/screenshots/screenshot-automatevx-01.png)
+   </details>
+3. Enable ATEM as a production switcher.
+4. Enter the ATEM IP address and output number (1 for Mix Effects 1, 2 for Mix Effects 2, etc.).
+5. Verify that the physical ATEM inputs correspond to the camera numbers in the **room design**.
    - Camera 1 connects to Input 1, Camera 2 to Input 2, etc.
    - In the web interface, open **Cameras**, select each camera and verify the image on the ATEM video output.
+   - Use PTZ controls where needed to be sure the correct camera is shown (camera must have the correct IP address configured in the room design)
 
+<details>
+  <summary>Automate VX Web UI - Cameras Tab</summary>
+
+  ![Automate VX Web UI Cameras Tab](assets/screenshots/screenshot-automatevx-02.png)
+</details>
+   
 ## 2. Switching behaviour
 
 ### 2.1. Understanding SuperSource
@@ -54,8 +95,14 @@ Compatibility information is based on Automate VX version 6.7.
 SuperSource is an ATEM input that composites up to four video windows, known as Box 1 to Box 4.
 
 - Each box can be enabled or disabled independently.
-- Configure box position and size in ATEM Software Control under **Palettes → SuperSource → Presets**.
 - Box 1 is at the top of the stacking order; Box 4 is at the bottom. If Box 1 overlaps Box 2, Box 1 appears in front.
+- Configure box position and size in ATEM Software Control under **Palettes → SuperSource → Presets**.
+
+<details>
+  <summary>ATEM Software Control - Palettes - SuperSource</summary>
+
+  ![ATEM Software Control 04](assets/screenshots/screenshot-atem-software-control-04.png)
+</details>
 
 ### 2.2. SuperSource and direct switching
 
