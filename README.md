@@ -6,28 +6,32 @@ This guide covers configuration, switching behaviour, layouts and setup scenario
 
 ### 1.1. Requirements
 
-Compatibility information is based on Automate VX version 6.7.
-
-#### Automate VX
+#### 1.1.1. Automate VX
+Download Automate VX software from the [Crestron Resource Library](https://www.crestron.com/support/search-results?c=0&m=10&q=Automate%20VX "Crestron Resource Library") and install on the Automate VX.
 
 | Version | Supported functionality |
 | --- | --- |
-| 6.3.0.34 and earlier | Full-screen switching only. |
-| 6.4.0.49 and later | Conversation Mode, layouts and scenarios on ATEM models that support SuperSource. |
+| 6.3.0.34 and earlier | Full-screen switching only |
+| 6.4.0.49 and later | Conversation Mode, layouts, and scenarios<br>Requires an ATEM model with SuperSource |
 
-#### ATEM Switchers software
+#### 1.1.2. ATEM Switchers software
+Download ATEM Switchers software from the [Blackmagic Design Support Center](https://www.blackmagicdesign.com/support/ "Blackmagic Design Support Center") and install on the Automate VX.
 
-[Download](https://www.blackmagicdesign.com/uk/support/) and install a supported version of the ATEM Switchers software on Automate VX.
+| Version | Status |
+| --- | --- |
+| 10.3 | Officially tested (Automate VX 6.7.0.17 release notes) |
+| 10.4.1 and 11.0.0 | Verified in use by AFSG |
 
-- **10.3:** Officially tested version.
-- **10.4.1 and 11.0.0:** Successfully used by AFSG.
-
-#### ATEM models
+#### 1.1.3. ATEM models
+Use a compatible ATEM switcher.
 
 | SuperSource support | ATEM models |
 | --- | --- |
-| Yes – multi-window layouts and scenarios | 2 M/E Constellation HD and 4K; 4 M/E Constellation HD, 4K and 8K; Mini Extreme; Mini Extreme ISO G2; SDI Extreme ISO |
-| No – full-screen switching only | Mini Pro; Mini Pro ISO; SDI; SDI Pro ISO; 1 M/E Constellation HD and 4K |
+| Yes – multi-window layouts and scenarios | 2 M/E Constellation HD and 4K<br>4 M/E Constellation HD, 4K and 8K<br>Mini Extreme<br>Mini Extreme ISO G2<br>SDI Extreme ISO |
+| No – full-screen switching only | Mini Pro<br>Mini Pro ISO<br>SDI<br>SDI Pro ISO<br>1 M/E Constellation HD and 4K |
+
+> [!NOTE]
+> The list of ATEM models is not comprehensive and other models with SuperSouce support may work.
 
 ### 1.2. Configure the ATEM
 
