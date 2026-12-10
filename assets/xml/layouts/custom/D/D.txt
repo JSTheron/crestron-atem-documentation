@@ -1,0 +1,24 @@
+<Macro index="0" name="SuperSource Macro" description="Created with H2R Layouts">
+<Op id="SuperSourceV2BoxEnable" superSource="0" boxIndex="0" enable="False" />
+<Op id="SuperSourceV2BoxEnable" superSource="0" boxIndex="1" enable="True" />
+<Op id="SuperSourceV2BoxInput" superSource="0" boxIndex="1" input="Camera2"/>
+<Op id="SuperSourceV2BoxSize" superSource="0" boxIndex="1" size="0.51"/>
+<Op id="SuperSourceV2BoxXPosition" superSource="0" boxIndex="1" xPosition="0.00010808308919270833"/>
+<Op id="SuperSourceV2BoxYPosition" superSource="0" boxIndex="1" yPosition="4.499928156534831"/>
+<Op id="SuperSourceV2BoxMaskEnable" superSource="0" boxIndex="1" enable="True"/>
+<Op id="SuperSourceV2BoxMaskLeft" superSource="0" boxIndex="1" left="0"/>
+<Op id="SuperSourceV2BoxMaskTop" superSource="0" boxIndex="1" top="0"/>
+<Op id="SuperSourceV2BoxMaskRight" superSource="0" boxIndex="1" right="0"/>
+<Op id="SuperSourceV2BoxMaskBottom" superSource="0" boxIndex="1" bottom="0"/>
+<Op id="SuperSourceV2BoxEnable" superSource="0" boxIndex="2" enable="True" />
+<Op id="SuperSourceV2BoxInput" superSource="0" boxIndex="2" input="Camera5"/>
+<Op id="SuperSourceV2BoxSize" superSource="0" boxIndex="2" size="0.51"/>
+<Op id="SuperSourceV2BoxXPosition" superSource="0" boxIndex="2" xPosition="0.00010808308919270833"/>
+<Op id="SuperSourceV2BoxYPosition" superSource="0" boxIndex="2" yPosition="-4.500071843465169"/>
+<Op id="SuperSourceV2BoxMaskEnable" superSource="0" boxIndex="2" enable="True"/>
+<Op id="SuperSourceV2BoxMaskLeft" superSource="0" boxIndex="2" left="0"/>
+<Op id="SuperSourceV2BoxMaskTop" superSource="0" boxIndex="2" top="0"/>
+<Op id="SuperSourceV2BoxMaskRight" superSource="0" boxIndex="2" right="0"/>
+<Op id="SuperSourceV2BoxMaskBottom" superSource="0" boxIndex="2" bottom="0"/>
+<Op id="SuperSourceV2BoxEnable" superSource="0" boxIndex="3" enable="False" />
+</Macro>
