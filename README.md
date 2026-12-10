@@ -35,41 +35,42 @@ Use a compatible ATEM switcher.
 
 ### 1.2. Configure the ATEM
 
-1. Connect the ATEM to your PC or Automate VX via USB.
-2. Open **ATEM Setup** and configure the ATEM with a static or reserved IP address.
-   <details>
-     <summary>ATEM Setup - Main Screen</summary>
+1. Set up ATEM network settings.
+   1. Connect the ATEM to your PC or Automate VX via USB.
+   2. Open **ATEM Setup** and configure the ATEM with a static or reserved IP address.
+      <details>
+        <summary>ATEM Setup - Main Screen</summary>
+   
+        ![ATEM Setup Network](assets/screenshots/screenshot-atem-setup-01.png)
+      </details>
+      <details>
+        <summary>ATEM Setup - IP Configuration</summary>
+   
+        ![ATEM Setup IP](assets/screenshots/screenshot-atem-setup-02.png)
+      </details>
 
-     ![ATEM Setup Network](assets/screenshots/screenshot-atem-setup-01.png)
-   </details>
-   <details>
-     <summary>ATEM Setup - IP Configuration</summary>
-
-     ![ATEM Setup IP](assets/screenshots/screenshot-atem-setup-02.png)
-   </details>
-
-
-3. Open **ATEM Software Control**.
-   <details>
-     <summary>ATEM Software Control - Main Screen</summary>
-
-     ![ATEM Software Control 01](assets/screenshots/screenshot-atem-software-control-01.png)
-   </details>
-
-5. Click the settings cog in the bottom-left corner, navigate to **Sources** and click **Reset** to restore the default source names.
-6. Under **Input**, verify that Input 1 is named `Camera 1`, Input 2 is named `Camera 2`, and so on.
-   <details>
-     <summary>ATEM Software Control - Input Tab</summary>
-
-     ![ATEM Software Control 02](assets/screenshots/screenshot-atem-software-control-02.png)
-   </details>
-
-8. Under **Output**, verify that the SuperSource is named `SuperSource`. If the ATEM has multiple SuperSources, rename `SuperSource 1` to `SuperSource`.
-   <details>
-     <summary>ATEM Software Control - Output Tab</summary>
-
-     ![ATEM Setup Network](assets/screenshots/screenshot-atem-software-control-03.png)
-   </details>
+2. Reset ATEM Input and Output names.
+   1. Open **ATEM Software Control**.
+      <details>
+        <summary>ATEM Software Control - Main Screen</summary>
+   
+        ![ATEM Software Control 01](assets/screenshots/screenshot-atem-software-control-01.png)
+      </details>
+   
+   2. Click the settings cog in the bottom-left corner, navigate to **Sources** and click **Reset** to restore the default source names.
+   3. Under **Input**, verify that Input 1 is named `Camera 1`, Input 2 is named `Camera 2`, and so on.
+      <details>
+        <summary>ATEM Software Control - Input Tab</summary>
+   
+        ![ATEM Software Control 02](assets/screenshots/screenshot-atem-software-control-02.png)
+      </details>
+   
+   4. Under **Output**, verify that the SuperSource is named `SuperSource`. If the ATEM has multiple SuperSources, rename `SuperSource 1` to `SuperSource`.
+      <details>
+        <summary>ATEM Software Control - Output Tab</summary>
+   
+        ![ATEM Setup Network](assets/screenshots/screenshot-atem-software-control-03.png)
+      </details>
    
 ### 1.3. Configure Automate VX
 
