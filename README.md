@@ -282,9 +282,9 @@ Automate VX parses each XML file and, if no errors are detected, adds its config
 
 ### 5.2. Edit a Conversation Mode or PTT layout
 
-Follow the [layout editing procedure](#51-edit-or-replace-a-layout), using the suffix `_CONVERSATION` before the `.xml` extension.
+Follow the [layout editing procedure](#51-edit-or-replace-a-layout), adding the suffix `_CONVERSATION` before the `.xml` extension (e.g. `A_CONVERSATION.xml`.
 
-For example, to customise the side-by-side composition for layout A:
+#### Example: customise the side-by-side composition for layout A
 
 1. Recall layout A and activate Conversation Mode.
 2. In ATEM Software Control, adjust the size and position of Box 2 (right) and Box 3 (left).
@@ -295,7 +295,7 @@ The custom composition is recalled when two virtual microphones are active and C
 
 ### 5.3. Edit a camera-specific override
 
-Follow the same layout editing procedure, adding an underscore and camera number before the `.xml` extension (e.g. `A_1.xml` for Camera 1 in layout A).
+Follow the [layout editing procedure](#51-edit-or-replace-a-layout), adding an underscore and camera number before the `.xml` extension (e.g. `A_1.xml` for Camera 1 in layout A).
 
 #### Example: change the static presenter camera in layout B
 
