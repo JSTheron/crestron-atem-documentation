@@ -128,6 +128,23 @@ SuperSource is an ATEM input that composites up to four video windows, known as 
 
 - **SuperSource:** Selects `SuperSource` on M/E 1. In the default full-screen layout, only Box 2 is enabled, so its source changes to `Camera 1`.
 - **Direct switching:** Selects `Camera 1` on the configured M/E output.
+<details>
+<summary>ATEM Software Control - SuperSource routed to output</summary>
+
+![ATEM Software Control 08](assets/screenshots/screenshot-atem-software-control-05.png)
+</details>
+
+<details>
+<summary>ATEM Software Control - Camera 1 routed to Box 2 of the SuperSource</summary>
+
+![ATEM Software Control 08](assets/screenshots/screenshot-atem-software-control-06.png)
+</details>
+
+<details>
+<summary>ATEM Software Control - Camera 1 routed to output</summary>
+
+![ATEM Software Control 08](assets/screenshots/screenshot-atem-software-control-07.png)
+</details>
 
 > [!NOTE]
 > The switching method is not configurable. Automate VX will always use SuperSource where available.
@@ -135,6 +152,12 @@ SuperSource is an ATEM input that composites up to four video windows, known as 
 ### 2.3. Multiple M/E outputs
 
 The number of Mix Effects (M/E) outputs depends on the ATEM model. For example, 2 M/E and 4 M/E models provide two and four M/E outputs respectively.
+
+<details>
+  <summary>ATEM Software Control - Example of a 2 M/E model</summary>
+
+  ![ATEM Software Control 08](assets/screenshots/screenshot-atem-software-control-08.png)
+</details>
 
 Configure the M/E output that Automate VX controls in its web interface. Typically, this is output 1. However, multiple Automate VX units can control separate M/E outputs on a single ATEM, for example in a divisible room.
 
