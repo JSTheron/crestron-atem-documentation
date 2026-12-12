@@ -199,22 +199,21 @@ Camera capacity depends on the ATEM model.
 
 Automate VX includes predefined ATEM layouts in `Layouts.xml` under the folder `C:\Program Files\1Beyond\ATEM Layouts`. When a layout is recalled, Automate VX sends the corresponding XML configuration to the ATEM to configure the SuperSource boxes, including their size, position and source.
 
-The supplied layouts are ready to use. After enabling ATEM, recall layout A, B or C in Automate VX. To modify them or create additional layouts, see [Custom ATEM layouts](#5-custom-atem-layouts).
+The predefined layouts are ready to use. After enabling ATEM, recall layout A, B or C in Automate VX. To modify them or create additional layouts, see [Custom ATEM layouts](#5-custom-atem-layouts).
 
-Where supplied, each layout sample ZIP contains:
+### 4.1. Predefined layouts in detail
 
-- `.xml` – configuration sent by Automate VX to the ATEM.
-- `.txt` – configuration that can be pasted into the [H2R ATEM layout builder](https://layouts.heretorecord.com/build/) to preview the layout without a connected ATEM.
-- `.png` – image of the H2R preview.
-
-
-### 4.1. Static and dynamic sources
+The tables from section [4.2](#42-layout-a--full-screen) onward describe the predefined layouts. They list the enabled SuperSource boxes, their configured starting sources, positions (X and Y) and size (scale). All unlisted boxes are disabled.
 
 - **Static source:** Remains assigned to a specified camera. Layout B uses Camera 1; layout C uses Camera 2.
 - **Dynamic source:** Changes to the selected or tracked speaker camera when Autoswitch is active.
 - **Camera-specific override:** Uses an alternative composition for a particular camera to prevent duplication within a layout, for example `B_1.xml` and `C_2.xml`.
 
-The tables below list the enabled SuperSource boxes, their configured starting sources, positions (X and Y) and size (scale). All unlisted boxes are disabled.
+There is also a ZIP file for each layout which contains:
+
+- `.xml` – configuration sent by Automate VX to the ATEM.
+- `.txt` – configuration that can be pasted into the [H2R ATEM layout builder](https://layouts.heretorecord.com/build/) to preview the layout without a connected ATEM.
+- `.png` – image of the H2R preview.
 
 ### 4.2. Layout A – Full-screen
 
