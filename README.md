@@ -444,10 +444,10 @@ When using [native ATEM setup scenarios](#61-option-1--native-atem-setup-scenari
 
 Displays the tracked speaker above Camera 5 (the room overview camera).
 
-| Box | Source | X | Y | Size |
-| --- | --- | ---: | ---: | ---: |
-| Box 2 (top) | Dynamic (initially Camera 2) | 0.00 | 4.50 | 0.51 |
-| Box 3 (bottom) | Static – Camera 5 | 0.00 | -4.50 | 0.51 |
+| Preview | Box | Source | X | Y | Size |
+| :---: | --- | --- | ---: | ---: | ---: |
+| <img src="assets/screenshots/D.png" alt="Layout D" width="80"> | Box 2 (top) | Dynamic (initially Camera 2) | 0.00 | 4.50 | 0.51 |
+| | Box 3 (bottom) | Static – Camera 5 | 0.00 | -4.50 | 0.51 |
 
 #### `D_5.xml` – Camera 5 override
 
@@ -455,9 +455,9 @@ Displays the tracked speaker above Camera 5 (the room overview camera).
 
 Displays Camera 5 full-screen when selected, including when it is used as the default shot, preventing duplicate images.
 
-| Box | Source | X | Y | Size |
-| --- | --- | ---: | ---: | ---: |
-| Box 2 (full-screen) | Static – Camera 5 | 0.00 | 0.00 | 1.00 |
+| Preview | Box | Source | X | Y | Size |
+| :---: | --- | --- | ---: | ---: | ---: |
+| <img src="assets/screenshots/D_5.png" alt="Layout D_5" width="80"> | Box 2 (full-screen) | Static – Camera 5 | 0.00 | 0.00 | 1.00 |
 
 ### 5.7. Example E – Tracked speaker and two static cameras
 
