@@ -338,10 +338,10 @@ Displays the first two tracked speakers in the queue when Conversation Mode or P
 
 Displays Camera 1 (typically the presenter tracking camera) on the left and the tracked speaker on the right.
 
-| Box | Source | X | Y | Size |
-| --- | --- | ---: | ---: | ---: |
-| Box 2 (right) | Dynamic (initially Camera 2) | 8.00 | 0.00 | 0.51 |
-| Box 3 (left) | Static – Camera 1 | -8.00 | 0.00 | 0.51 |
+| Preview | Box | Source | X | Y | Size |
+| :---: | --- | --- | ---: | ---: | ---: |
+| <img src="assets/screenshots/B.png" alt="Layout B" width="80"> | Box 2 (right) | Dynamic (initially Camera 2) | 8.00 | 0.00 | 0.51 |
+| | Box 3 (left) | Static – Camera 1 | -8.00 | 0.00 | 0.51 |
 
 #### `B_1.xml` – Camera 1 override
 
@@ -349,9 +349,9 @@ Displays Camera 1 (typically the presenter tracking camera) on the left and the 
 
 Displays Camera 1 full-screen when selected, preventing it from appearing twice in the Q&A layout.
 
-| Box | Source | X | Y | Size |
-| --- | --- | ---: | ---: | ---: |
-| Box 2 (full-screen) | Static – Camera 1 | 0.00 | 0.00 | 1.00 |
+| Preview | Box | Source | X | Y | Size |
+| :---: | --- | --- | ---: | ---: | ---: |
+| <img src="assets/screenshots/B_1.png" alt="Layout B_1" width="80"> | Box 2 (full-screen) | Static – Camera 1 | 0.00 | 0.00 | 1.00 |
 
 ### 4.4. Layout C – Picture-in-picture (PiP)
 
@@ -361,10 +361,10 @@ Displays Camera 1 full-screen when selected, preventing it from appearing twice 
 
 Displays the tracked speaker full-screen with Camera 2 in a persistent PiP window. Camera 2 is typically a room overview or tracking camera.
 
-| Box | Source | X | Y | Size |
-| --- | --- | ---: | ---: | ---: |
-| Box 1 (bottom-right PiP) | Static – Camera 2 | 11.00 | -6.00 | 0.30 |
-| Box 2 (full-screen) | Dynamic (initially Camera 1) | 0.00 | 0.00 | 1.00 |
+| Preview | Box | Source | X | Y | Size |
+| :---: | --- | --- | ---: | ---: | ---: |
+| <img src="assets/screenshots/C.png" alt="Layout C" width="80"> | Box 1 (bottom-right PiP) | Static – Camera 2 | 11.00 | -6.00 | 0.30 |
+| | Box 2 (full-screen) | Dynamic (initially Camera 1) | 0.00 | 0.00 | 1.00 |
 
 #### `C_2.xml` – Camera 2 override
 
@@ -372,9 +372,9 @@ Displays the tracked speaker full-screen with Camera 2 in a persistent PiP windo
 
 Displays Camera 2 full-screen when selected, preventing it from appearing both as the main image and in the PiP window.
 
-| Box | Source | X | Y | Size |
-| --- | --- | ---: | ---: | ---: |
-| Box 2 (full-screen) | Static – Camera 2 | 0.00 | 0.00 | 1.00 |
+| Preview | Box | Source | X | Y | Size |
+| :---: | --- | --- | ---: | ---: | ---: |
+| <img src="assets/screenshots/C_2.png" alt="Layout C_2" width="80"> | Box 2 (full-screen) | Static – Camera 2 | 0.00 | 0.00 | 1.00 |
 
 ## 5. Custom ATEM layouts
 
