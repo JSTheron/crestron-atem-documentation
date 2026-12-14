@@ -199,6 +199,94 @@ Camera capacity depends on the ATEM model.
 
 Automate VX includes predefined ATEM layouts in `Layouts.xml` under the folder `C:\Program Files\1Beyond\ATEM Layouts`. When a layout is recalled, Automate VX sends the corresponding XML configuration to the ATEM to configure the SuperSource boxes, including their size, position and source.
 
+<details>
+<summary>Example of the Layouts.xml file</summary>
+
+```xml
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<layouts>
+  <scenario_shots>
+    <Scenario_1>
+      <SuperSource index="0" artFillInput="0" artKeyInput="3011" artOption="Background" artPreMultiplied="False" artClip="50" artGain="70" artInvertKey="False" borderEnabled="False" borderBevel="InOut" borderHue="0" borderSaturation="0" borderLuma="100" borderWidthOut="0.5" borderWidthIn="0.5" borderSoftnessOut="0" borderSoftnessIn="0" borderBevelPosition="0.5" borderBevelSoftness="0" borderLightSourceDirection="36" borderLightSourceAltitude="25">
+        <Boxes>
+          <Box index="0" enabled="False" inputSource="0" xPosition="0" yPosition="0" size="1" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="1" enabled="True" inputSource="1" xPosition="0" yPosition="0" size="1" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="2" enabled="False" inputSource="0" xPosition="0" yPosition="0" size="1" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="3" enabled="False" inputSource="0" xPosition="0" yPosition="0" size="1" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+        </Boxes>
+      </SuperSource>
+    </Scenario_1>
+  </scenario_shots>
+  <a_layouts>
+    <A>
+      <SuperSource index="0" artFillInput="0" artKeyInput="3011" artOption="Background" artPreMultiplied="False" artClip="50" artGain="70" artInvertKey="False" borderEnabled="False" borderBevel="InOut" borderHue="0" borderSaturation="0" borderLuma="100" borderWidthOut="0.5" borderWidthIn="0.5" borderSoftnessOut="0" borderSoftnessIn="0" borderBevelPosition="0.5" borderBevelSoftness="0" borderLightSourceDirection="36" borderLightSourceAltitude="25">
+        <Boxes>
+          <Box index="0" enabled="False" inputSource="0" xPosition="0" yPosition="0" size="1" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="1" enabled="True" inputSource="1" xPosition="0" yPosition="0" size="1" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="2" enabled="False" inputSource="0" xPosition="0" yPosition="0" size="1" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="3" enabled="False" inputSource="0" xPosition="0" yPosition="0" size="1" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+        </Boxes>
+      </SuperSource>
+    </A>
+    <A_CONVERSATION>
+      <SuperSource index="0" artFillInput="0" artKeyInput="3011" artOption="Background" artPreMultiplied="False" artClip="100" artGain="100" artInvertKey="False" borderEnabled="False" borderBevel="InOut" borderHue="0" borderSaturation="0" borderLuma="100" borderWidthOut="0.5" borderWidthIn="0.5" borderSoftnessOut="0" borderSoftnessIn="0" borderBevelPosition="0.5" borderBevelSoftness="0" borderLightSourceDirection="36" borderLightSourceAltitude="25">
+        <Boxes>
+          <Box index="0" enabled="False" inputSource="0" xPosition="0" yPosition="0" size="0" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="1" enabled="True" inputSource="0" xPosition="8" yPosition="0" size="0.51" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="2" enabled="True" inputSource="0" xPosition="-8" yPosition="0" size="0.51" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="3" enabled="False" inputSource="0" xPosition="0" yPosition="0" size="0" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+        </Boxes>
+      </SuperSource>
+    </A_CONVERSATION>
+  </a_layouts>
+  <b_layouts>
+    <B>
+      <SuperSource index="0" artFillInput="0" artKeyInput="3011" artOption="Background" artPreMultiplied="False" artClip="50" artGain="70" artInvertKey="False" borderEnabled="False" borderBevel="InOut" borderHue="0" borderSaturation="0" borderLuma="100" borderWidthOut="0.5" borderWidthIn="0.5" borderSoftnessOut="0" borderSoftnessIn="0" borderBevelPosition="0.5" borderBevelSoftness="0" borderLightSourceDirection="36" borderLightSourceAltitude="25">
+        <Boxes>
+          <Box index="0" enabled="False" inputSource="0" xPosition="0" yPosition="0" size="1" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="1" enabled="True" inputSource="2" xPosition="8" yPosition="0" size="0.51" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="2" enabled="True" inputSource="1" xPosition="-8" yPosition="0" size="0.51" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="3" enabled="False" inputSource="0" xPosition="0" yPosition="0" size="1" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+        </Boxes>
+      </SuperSource>
+    </B>
+	<B_1>
+      <SuperSource index="0" artFillInput="0" artKeyInput="3011" artOption="Background" artPreMultiplied="False" artClip="100" artGain="100" artInvertKey="False" borderEnabled="False" borderBevel="InOut" borderHue="0" borderSaturation="0" borderLuma="0" borderWidthOut="0.5" borderWidthIn="0.5" borderSoftnessOut="0" borderSoftnessIn="0" borderBevelPosition="0.5" borderBevelSoftness="0" borderLightSourceDirection="36" borderLightSourceAltitude="100">
+        <Boxes>
+          <Box index="0" enabled="False" inputSource="0" xPosition="0" yPosition="0" size="0" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="1" enabled="True" inputSource="1" xPosition="0" yPosition="0" size="1" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="2" enabled="False" inputSource="0" xPosition="0" yPosition="0" size="0" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="3" enabled="False" inputSource="0" xPosition="0" yPosition="0" size="0" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+        </Boxes>
+      </SuperSource>
+    </B_1>
+  </b_layouts>
+  <c_layouts>
+    <C>
+      <SuperSource index="0" artFillInput="0" artKeyInput="3011" artOption="Background" artPreMultiplied="False" artClip="50" artGain="70" artInvertKey="False" borderEnabled="False" borderBevel="InOut" borderHue="0" borderSaturation="0" borderLuma="100" borderWidthOut="0.5" borderWidthIn="0.5" borderSoftnessOut="0" borderSoftnessIn="0" borderBevelPosition="0.5" borderBevelSoftness="0" borderLightSourceDirection="36" borderLightSourceAltitude="25">
+        <Boxes>
+          <Box index="0" enabled="True" inputSource="2" xPosition="11" yPosition="-6" size="0.3" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="1" enabled="True" inputSource="1" xPosition="0" yPosition="0" size="1" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="2" enabled="False" inputSource="0" xPosition="0" yPosition="0" size="1" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="3" enabled="False" inputSource="0" xPosition="0" yPosition="0" size="1" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+        </Boxes>
+      </SuperSource>
+    </C>
+	<C_2>
+      <SuperSource index="0" artFillInput="0" artKeyInput="3011" artOption="Background" artPreMultiplied="False" artClip="100" artGain="100" artInvertKey="False" borderEnabled="False" borderBevel="InOut" borderHue="0" borderSaturation="0" borderLuma="0" borderWidthOut="0.5" borderWidthIn="0.5" borderSoftnessOut="0" borderSoftnessIn="0" borderBevelPosition="0.5" borderBevelSoftness="0" borderLightSourceDirection="36" borderLightSourceAltitude="100">
+        <Boxes>
+          <Box index="0" enabled="False" inputSource="0" xPosition="0" yPosition="0" size="0" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="1" enabled="True" inputSource="2" xPosition="0" yPosition="0" size="1" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="2" enabled="False" inputSource="0" xPosition="0" yPosition="0" size="0" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+          <Box index="3" enabled="False" inputSource="0" xPosition="0" yPosition="0" size="0" cropped="False" cropTop="0" cropBottom="0" cropLeft="0" cropRight="0" />
+        </Boxes>
+      </SuperSource>
+    </C_2>
+  </c_layouts>
+</layouts>
+```
+</details>
+
 The predefined layouts are ready to use. After enabling ATEM, recall layout A, B or C in Automate VX. To modify them or create additional layouts, see [Custom ATEM layouts](#5-custom-atem-layouts).
 
 ### 4.1. Predefined layouts in detail
@@ -223,9 +311,11 @@ There is also a ZIP file for each layout which contains:
 
 Displays the selected or tracked speaker camera full-screen.
 
-| Box | Source | X | Y | Size |
-| --- | --- | ---: | ---: | ---: |
-| Box 2 (full-screen) | Dynamic (initially Camera 1) | 0.00 | 0.00 | 1.00 |
+
+| Preview | Box | Source | X | Y | Size |
+| :---: | --- | --- | ---: | ---: | ---: |
+| <img src="assets/xml/layouts/defaults/A/A.png" alt="Layout A" width="80"> | Box 2 (full-screen) | Dynamic (initially Camera 1) | 0.00 | 0.00 | 1.00 |
+
 
 #### `A_CONVERSATION.xml` – Side-by-side
 
@@ -233,10 +323,12 @@ Displays the selected or tracked speaker camera full-screen.
 
 Displays the first two tracked speakers in the queue when Conversation Mode or Push to Talk (PTT) mode is enabled in layout A.
 
-| Box | Source | X | Y | Size |
-| --- | --- | ---: | ---: | ---: |
-| Box 2 (right) | Dynamic (initially black) | 8.00 | 0.00 | 0.51 |
-| Box 3 (left) | Dynamic (initially black) | -8.00 | 0.00 | 0.51 |
+
+| Preview | Box | Source | X | Y | Size |
+| :---: | --- | --- | ---: | ---: | ---: |
+| <img src="assets/xml/layouts/defaults/A_CONVERSATION/A_CONVERSATION.png" alt="Layout A_CONVERSATION" width="80"> | Box 2 (right) | Dynamic (initially black) | 8.00 | 0.00 | 0.51 |
+| | Box 3 (left) | Dynamic (initially black) | -8.00 | 0.00 | 0.51 |
+
 
 ### 4.3. Layout B – Q&A
 
