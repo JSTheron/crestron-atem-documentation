@@ -314,7 +314,7 @@ Displays the selected or tracked speaker camera full-screen.
 
 | Preview | Box | Source | X | Y | Size |
 | :---: | --- | --- | ---: | ---: | ---: |
-| <img src="assets/xml/layouts/defaults/A/A.png" alt="Layout A" width="80"> | Box 2 (full-screen) | Dynamic (initially Camera 1) | 0.00 | 0.00 | 1.00 |
+| <img src="assets/screenshots/A.png" alt="Layout A" width="80"> | Box 2 (full-screen) | Dynamic (initially Camera 1) | 0.00 | 0.00 | 1.00 |
 
 
 #### `A_CONVERSATION.xml` – Side-by-side
@@ -326,7 +326,7 @@ Displays the first two tracked speakers in the queue when Conversation Mode or P
 
 | Preview | Box | Source | X | Y | Size |
 | :---: | --- | --- | ---: | ---: | ---: |
-| <img src="assets/xml/layouts/defaults/A_CONVERSATION/A_CONVERSATION.png" alt="Layout A_CONVERSATION" width="80"> | Box 2 (right) | Dynamic (initially black) | 8.00 | 0.00 | 0.51 |
+| <img src="assets/screenshots/A_CONVERSATION.png" alt="Layout A_CONVERSATION" width="80"> | Box 2 (right) | Dynamic (initially black) | 8.00 | 0.00 | 0.51 |
 | | Box 3 (left) | Dynamic (initially black) | -8.00 | 0.00 | 0.51 |
 
 
