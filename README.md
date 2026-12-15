@@ -555,6 +555,12 @@ In ATEM Software Control:
 
 #### Configure the scenario in Automate VX
 
+<details>
+<summary>Automate VX Web UI - Scenario Tab</summary>
+
+![Automate VX Web UI Scenario Tab](assets/screenshots/screenshot-automatevx-06.png)
+</details>
+
 1. Open the **Scenario Editor** (clapperboard icon) in the Automate VX web interface.
 2. Enter the scenario name and select a room configuration containing the setup camera.
 3. Under **Output**, select **No Action** to avoid an error.
