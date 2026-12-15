@@ -532,6 +532,24 @@ If the images are not uploaded, type `%PROGRAMDATA%\Room Setup Loader\Logs` into
 
 #### Configure SuperSource and export the scenario
 
+<details>
+<summary>ATEM Software Control - Media Pool</summary>
+
+![ATEM Software Control 01](assets/screenshots/screenshot-atem-software-control-11.png)
+</details>
+
+<details>
+<summary>ATEM Software Control - Media Pool routing</summary>
+
+![ATEM Software Control 01](assets/screenshots/screenshot-atem-software-control-12.png)
+</details>
+
+<details>
+<summary>ATEM Software Control - SuperSource art configuration</summary>
+
+![ATEM Software Control 01](assets/screenshots/screenshot-atem-software-control-13.png)
+</details>
+  
 In ATEM Software Control:
 
 1. Navigate to **Palettes → SuperSource → Presets**.
