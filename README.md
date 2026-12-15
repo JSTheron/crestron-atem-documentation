@@ -517,7 +517,6 @@ The Media Pool contents are lost when the ATEM reboots. A 3rd party utility call
   <img src="https://github.com/JSTheron/RoomSetupLoader/blob/main/assets/Angular%20RSL%20Upload%20Icon.png" alt="Logo" width="150" height="150">
 </a>
 
-
 1. Download [Room Setup Loader](https://github.com/JSTheron/RoomSetupLoader) to the administrator account on Automate VX.
 2. Run the installer and enter the ATEM IP address.
 3. Configure the image folder and file name prefix, or accept the defaults:
@@ -547,11 +546,11 @@ In ATEM Software Control:
 3. Navigate to **Media → MP1** and select the required setup image in the Media Pool (e.g. Still 1).
 4. Select **File → Save As**, then click **Select None**.
 5. Select **SuperSource** and **all Media Players**, then save the XML file.
+6. Rename the XML file in Windows File Explorer to match the scenario name, without spaces (e.g. `Setup_01.xml`).
+7. Repeat this process for each setup image you wish to use.
 
 > [!NOTE]
 > Select all Media Players, not just Media Player 1. Otherwise, Automate VX may produce an "object reference not set" error when the scenario is recalled.
-
-6. Rename the XML file in Windows File Explorer to match the scenario name, without spaces (e.g. `Setup_01.xml`).
 
 #### Configure the scenario in Automate VX
 
@@ -562,16 +561,21 @@ In ATEM Software Control:
 </details>
 
 1. Open the **Scenario Editor** (clapperboard icon) in the Automate VX web interface.
-2. Enter the scenario name and select a room configuration containing the setup camera.
-3. Under **Output**, select **No Action** to avoid an error.
-4. Under **Layout**, select **No Action** to prevent a layout change from overriding the SuperSource art configuration.
-5. In the shot configuration, clear **No Action** and click **Upload Shot**. Select the exported XML file.
-6. Under **Camera Aiming**, with the camera in the correct position to match the setup image, save the PTZ override. Verify that the override is shown in green.
-7. Click **Save Scenario**.
+2. Give the scenario a name and select a room configuration containing the setup camera.
+3. Under **Autoswitch**, select **Off**.
+4. Under **Output**, select **No Action** to avoid an error.
+5. Under **Layout**, select **No Action** to prevent a layout change from overriding the SuperSource art configuration.
+6. In the shot configuration, clear **No Action** and click **Upload Shot**.
+7. Select the exported XML file. The **Shot** field will be automatically filled in with the name of the XML file.
+8. Under **Camera Aiming**, with the camera in the correct position to match the setup image, save the PTZ override. Verify that the override is shown in green.
+9. Click **Save Scenario**.
+10. Repeat this process for each setup image you wish to use.
 
-For each additional setup scenario, select the corresponding Media Pool still, update the camera source if necessary, export the XML and configure the scenario with its PTZ override.
+> [!NOTE]
+> Do not edit the shot name after uploading the XML file or else the scenario will fail to recall.
 
-Ensure the normal layouts use **Background** art placement as described in [section 5.1](#51-edit-or-replace-a-layout).
+> [!NOTE]
+> When using this method, ensure that all layouts use **Background** art placement as described in [section 5.1](#51-edit-or-replace-a-layout). When a layout is recalled, the setup art will be hidden.
 
 ### 6.2. Option 2 – Route Wirecast through the ATEM
 
