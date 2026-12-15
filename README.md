@@ -311,10 +311,9 @@ There is also a ZIP file for each layout which contains:
 
 Displays the selected or tracked speaker camera full-screen.
 
-
-| Preview | Box | Source | X | Y | Size |
-| :---: | --- | --- | ---: | ---: | ---: |
-| <img src="assets/screenshots/A.png" alt="Layout A" width="80"> | Box 2 (full-screen) | Dynamic (initially Camera 1) | 0.00 | 0.00 | 1.00 |
+| Preview | Box | Source | X | Y | Size | Example |
+| :---: | --- | --- | ---: | ---: | ---: | --- |
+| <img src="assets/screenshots/A.png" alt="Layout A" width="80"> | Box 2 (full-screen) | Dynamic (initially Camera 1) | 0.00 | 0.00 | 1.00 | [A.zip](assets/zip/A.zip) |
 
 
 #### `A_CONVERSATION.xml` – Side-by-side
@@ -324,10 +323,10 @@ Displays the selected or tracked speaker camera full-screen.
 Displays the first two tracked speakers in the queue when Conversation Mode or Push to Talk (PTT) mode is enabled in layout A.
 
 
-| Preview | Box | Source | X | Y | Size |
-| :---: | --- | --- | ---: | ---: | ---: |
-| <img src="assets/screenshots/A_CONVERSATION.png" alt="Layout A_CONVERSATION" width="80"> | Box 2 (right) | Dynamic (initially black) | 8.00 | 0.00 | 0.51 |
-| | Box 3 (left) | Dynamic (initially black) | -8.00 | 0.00 | 0.51 |
+| Preview | Box | Source | X | Y | Size | Example |
+| :---: | --- | --- | ---: | ---: | ---: | --- |
+| <img src="assets/screenshots/A_CONVERSATION.png" alt="Layout A_CONVERSATION" width="80"> | Box 2 (right) | Dynamic (initially black) | 8.00 | 0.00 | 0.51 | [A_CONVERSATION.zip](assets/zip/A_CONVERSATION.zip) |
+| | Box 3 (left) | Dynamic (initially black) | -8.00 | 0.00 | 0.51 | |
 
 
 ### 4.3. Layout B – Q&A
@@ -338,10 +337,10 @@ Displays the first two tracked speakers in the queue when Conversation Mode or P
 
 Displays Camera 1 (typically the presenter tracking camera) on the left and the tracked speaker on the right.
 
-| Preview | Box | Source | X | Y | Size |
-| :---: | --- | --- | ---: | ---: | ---: |
-| <img src="assets/screenshots/B.png" alt="Layout B" width="80"> | Box 2 (right) | Dynamic (initially Camera 2) | 8.00 | 0.00 | 0.51 |
-| | Box 3 (left) | Static – Camera 1 | -8.00 | 0.00 | 0.51 |
+| Preview | Box | Source | X | Y | Size | Example |
+| :---: | --- | --- | ---: | ---: | ---: | --- |
+| <img src="assets/screenshots/B.png" alt="Layout B" width="80"> | Box 2 (right) | Dynamic (initially Camera 2) | 8.00 | 0.00 | 0.51 | [B.zip](assets/zip/B.zip) |
+| | Box 3 (left) | Static – Camera 1 | -8.00 | 0.00 | 0.51 | |
 
 #### `B_1.xml` – Camera 1 override
 
@@ -349,9 +348,9 @@ Displays Camera 1 (typically the presenter tracking camera) on the left and the 
 
 Displays Camera 1 full-screen when selected, preventing it from appearing twice in the Q&A layout.
 
-| Preview | Box | Source | X | Y | Size |
-| :---: | --- | --- | ---: | ---: | ---: |
-| <img src="assets/screenshots/B_1.png" alt="Layout B_1" width="80"> | Box 2 (full-screen) | Static – Camera 1 | 0.00 | 0.00 | 1.00 |
+| Preview | Box | Source | X | Y | Size | Example |
+| :---: | --- | --- | ---: | ---: | ---: | --- |
+| <img src="assets/screenshots/B_1.png" alt="Layout B_1" width="80"> | Box 2 (full-screen) | Static – Camera 1 | 0.00 | 0.00 | 1.00 | [B_1.zip](assets/zip/B_1.zip) |
 
 ### 4.4. Layout C – Picture-in-picture (PiP)
 
@@ -361,10 +360,10 @@ Displays Camera 1 full-screen when selected, preventing it from appearing twice 
 
 Displays the tracked speaker full-screen with Camera 2 in a persistent PiP window. Camera 2 is typically a room overview or tracking camera.
 
-| Preview | Box | Source | X | Y | Size |
-| :---: | --- | --- | ---: | ---: | ---: |
-| <img src="assets/screenshots/C.png" alt="Layout C" width="80"> | Box 1 (bottom-right PiP) | Static – Camera 2 | 11.00 | -6.00 | 0.30 |
-| | Box 2 (full-screen) | Dynamic (initially Camera 1) | 0.00 | 0.00 | 1.00 |
+| Preview | Box | Source | X | Y | Size | Example |
+| :---: | --- | --- | ---: | ---: | ---: | --- |
+| <img src="assets/screenshots/C.png" alt="Layout C" width="80"> | Box 1 (bottom-right PiP) | Static – Camera 2 | 11.00 | -6.00 | 0.30 | [C.zip](assets/zip/C.zip) |
+| | Box 2 (full-screen) | Dynamic (initially Camera 1) | 0.00 | 0.00 | 1.00 | |
 
 #### `C_2.xml` – Camera 2 override
 
@@ -372,9 +371,9 @@ Displays the tracked speaker full-screen with Camera 2 in a persistent PiP windo
 
 Displays Camera 2 full-screen when selected, preventing it from appearing both as the main image and in the PiP window.
 
-| Preview | Box | Source | X | Y | Size |
-| :---: | --- | --- | ---: | ---: | ---: |
-| <img src="assets/screenshots/C_2.png" alt="Layout C_2" width="80"> | Box 2 (full-screen) | Static – Camera 2 | 0.00 | 0.00 | 1.00 |
+| Preview | Box | Source | X | Y | Size | Example |
+| :---: | --- | --- | ---: | ---: | ---: | --- |
+| <img src="assets/screenshots/C_2.png" alt="Layout C_2" width="80"> | Box 2 (full-screen) | Static – Camera 2 | 0.00 | 0.00 | 1.00 | [C_2.zip](assets/zip/C_2.zip) |
 
 ## 5. Custom ATEM layouts
 
@@ -445,10 +444,10 @@ When using [native ATEM setup scenarios](#61-option-1--native-atem-setup-scenari
 
 Displays the tracked speaker above Camera 5 (the room overview camera).
 
-| Preview | Box | Source | X | Y | Size |
-| :---: | --- | --- | ---: | ---: | ---: |
-| <img src="assets/screenshots/D.png" alt="Layout D" width="80"> | Box 2 (top) | Dynamic (initially Camera 2) | 0.00 | 4.50 | 0.51 |
-| | Box 3 (bottom) | Static – Camera 5 | 0.00 | -4.50 | 0.51 |
+| Preview | Box | Source | X | Y | Size | Example |
+| :---: | --- | --- | ---: | ---: | ---: | --- |
+| <img src="assets/screenshots/D.png" alt="Layout D" width="80"> | Box 2 (top) | Dynamic (initially Camera 2) | 0.00 | 4.50 | 0.51 | [D.zip](assets/zip/D.zip) |
+| | Box 3 (bottom) | Static – Camera 5 | 0.00 | -4.50 | 0.51 | |
 
 #### `D_5.xml` – Camera 5 override
 
@@ -456,9 +455,9 @@ Displays the tracked speaker above Camera 5 (the room overview camera).
 
 Displays Camera 5 full-screen when selected, including when it is used as the default shot, preventing duplicate images.
 
-| Preview | Box | Source | X | Y | Size |
-| :---: | --- | --- | ---: | ---: | ---: |
-| <img src="assets/screenshots/D_5.png" alt="Layout D_5" width="80"> | Box 2 (full-screen) | Static – Camera 5 | 0.00 | 0.00 | 1.00 |
+| Preview | Box | Source | X | Y | Size | Example |
+| :---: | --- | --- | ---: | ---: | ---: | --- |
+| <img src="assets/screenshots/D_5.png" alt="Layout D_5" width="80"> | Box 2 (full-screen) | Static – Camera 5 | 0.00 | 0.00 | 1.00 | [D_5.zip](assets/zip/D_5.zip) |
 
 ### 5.7. Example E – Tracked speaker and two static cameras
 
@@ -470,11 +469,11 @@ Displays the tracked speaker above two static camera images. The static cameras 
 
 This is useful when two cameras provide separate left and right room views instead of a single wide-angle room overview.
 
-| Preview | Box | Source | X | Y | Size |
-| :---: | --- | --- | ---: | ---: | ---: |
-| <img src="assets/screenshots/E.png" alt="Layout E" width="80"> | Box 2 (top centre) | Dynamic (initially Camera 1) | 0.00 | 4.50 | 0.50 |
-| | Box 3 (bottom left) | Static – Camera 7 | -8.00 | -4.50 | 0.51 |
-| | Box 4 (bottom right) | Static – Camera 8 | 8.00 | -4.50 | 0.51 |
+| Preview | Box | Source | X | Y | Size | Example |
+| :---: | --- | --- | ---: | ---: | ---: | --- |
+| <img src="assets/screenshots/E.png" alt="Layout E" width="80"> | Box 2 (top centre) | Dynamic (initially Camera 1) | 0.00 | 4.50 | 0.50 | [E.zip](assets/zip/E.zip) |
+| | Box 3 (bottom left) | Static – Camera 7 | -8.00 | -4.50 | 0.51 | |
+| | Box 4 (bottom right) | Static – Camera 8 | 8.00 | -4.50 | 0.51 | |
 
 #### `E_7.xml` and `E_8.xml` – Camera 7 and Camera 8 overrides
 
@@ -482,10 +481,10 @@ This is useful when two cameras provide separate left and right room views inste
 
 When either static camera is selected, disable the dynamic tracked-speaker box to prevent duplication. Both overrides display Camera 7 and Camera 8 below centre, using the same configuration. Alternatively, centre the two images vertically, as in layout B.
 
-| Preview | Box | Source | X | Y | Size |
-| :---: | --- | --- | ---: | ---: | ---: |
-| <img src="assets/screenshots/E_7.png" alt="Layout E_7" width="80"> | Box 3 (bottom left) | Static – Camera 7 | -8.00 | -4.50 | 0.51 |
-| | Box 4 (bottom right) | Static – Camera 8 | 8.00 | -4.50 | 0.51 |
+| Preview | Box | Source | X | Y | Size | Example |
+| :---: | --- | --- | ---: | ---: | ---: | --- |
+| <img src="assets/screenshots/E_7.png" alt="Layout E_7" width="80"> | Box 3 (bottom left) | Static – Camera 7 | -8.00 | -4.50 | 0.51 | [E_7.zip](assets/zip/E_7.zip) / [E_8.zip](assets/zip/E_8.zip) |
+| | Box 4 (bottom right) | Static – Camera 8 | 8.00 | -4.50 | 0.51 | |
 
 
 ## 6. ATEM setup scenarios
