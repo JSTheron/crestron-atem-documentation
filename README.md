@@ -174,7 +174,8 @@ One ATEM with four M/E outputs and four IV-SAM-VX2 units:
 | Room 3 | 3 | M/E 3 – direct switching between Camera 1–40 |
 | Room 4 | 4 | M/E 4 – direct switching between Camera 1–40 |
 
-Camera capacity depends on the ATEM model.
+> [!NOTE]
+> Camera capacity depends on the ATEM model.
 
 #### Configuration tips
 
