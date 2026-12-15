@@ -565,7 +565,7 @@ In ATEM Software Control:
 
 For each additional setup scenario, select the corresponding Media Pool still, update the camera source if necessary, export the XML and configure the scenario with its PTZ override.
 
-Ensure the normal layouts use **Background** art placement as described in [SuperSource art and setup scenarios](#55-supersource-art-and-setup-scenarios).
+Ensure the normal layouts use **Background** art placement as described in [section 5.1](#51-edit-or-replace-a-layout).
 
 ### 6.2. Option 2 – Route Wirecast through the ATEM
 
