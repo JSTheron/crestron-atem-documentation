@@ -7,7 +7,7 @@ This guide covers configuration, switching behaviour, layouts and setup scenario
 ### 1.1. Requirements
 
 #### 1.1.1. Automate VX
-Download Automate VX software from the [Crestron Resource Library](https://www.crestron.com/support/search-results?c=0&m=10&q=Automate%20VX "Crestron Resource Library") and install on the Automate VX.
+Download the latest Automate VX software from the [Crestron Resource Library](https://www.crestron.com/support/search-results?c=0&m=10&q=Automate%20VX "Crestron Resource Library") and install on the Automate VX.
 
 | Version | Supported functionality |
 | --- | --- |
@@ -200,6 +200,8 @@ One ATEM with four M/E outputs and four IV-SAM-VX2 units:
 
 Automate VX includes predefined ATEM layouts in `Layouts.xml` under the folder `C:\Program Files\1Beyond\ATEM Layouts`. When a layout is recalled, Automate VX sends the corresponding XML configuration to the ATEM to configure the SuperSource boxes, including their size, position and source.
 
+The predefined layouts are ready to use out of the box. After [enabling ATEM](/README.md#13-configure-automate-vx) as a production switcher, simply recall layout A, B or C in Automate VX and start Autoswitch.
+
 <details>
 <summary>Example of the Layouts.xml file</summary>
 
@@ -287,8 +289,6 @@ Automate VX includes predefined ATEM layouts in `Layouts.xml` under the folder `
 </layouts>
 ```
 </details>
-
-The predefined layouts are ready to use. After enabling ATEM, recall layout A, B or C in Automate VX. To modify them or create additional layouts, see [Custom ATEM layouts](#5-custom-atem-layouts).
 
 ### 4.1. Predefined layouts in detail
 
