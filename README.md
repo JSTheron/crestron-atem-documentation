@@ -432,11 +432,7 @@ When Camera 1 is selected, Camera 6 appears on the left and Camera 1 on the righ
 4. If required, upload a Conversation Mode layout (e.g. `D_CONVERSATION.xml`) with Box 2 and Box 3 configured.
 5. For camera-specific overrides, upload additional files named `D_x.xml`, where `x` is the camera number.
 
-### 5.5. SuperSource art and setup scenarios
-
-When using [native ATEM setup scenarios](#61-option-1--native-atem-setup-scenarios), set **Palettes → SuperSource → Art → Place In** to **Background** in all layouts, so the setup image does not overlay the camera image when a layout is recalled.
-
-### 5.6. Example D – Tracked speaker and room overview
+### 5.5. Example D – Tracked speaker and room overview
 
 #### `D.xml`
 
@@ -459,7 +455,7 @@ Displays Camera 5 full-screen when selected, including when it is used as the de
 | :---: | --- | --- | ---: | ---: | ---: | --- |
 | <img src="assets/screenshots/D_5.png" alt="Layout D_5" width="80"> | Box 2 (full-screen) | Static – Camera 5 | 0.00 | 0.00 | 1.00 | [D_5.zip](assets/zip/D_5.zip) |
 
-### 5.7. Example E – Tracked speaker and two static cameras
+### 5.6. Example E – Tracked speaker and two static cameras
 
 #### `E.xml`
 
