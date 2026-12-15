@@ -531,24 +531,6 @@ The Media Pool contents are lost when the ATEM reboots. A 3rd party utility call
 If the images are not uploaded, type `%PROGRAMDATA%\Room Setup Loader\Logs` into the start menu and press enter. This will open the logs folder. A new log is generated each time the application runs and identifies issues such as missing images or unsuccessful ATEM connections.
 
 #### Configure SuperSource and export the scenario
-
-<details>
-<summary>ATEM Software Control - Media Pool</summary>
-
-![ATEM Software Control 01](assets/screenshots/screenshot-atem-software-control-11.png)
-</details>
-
-<details>
-<summary>ATEM Software Control - Media Pool routing</summary>
-
-![ATEM Software Control 01](assets/screenshots/screenshot-atem-software-control-12.png)
-</details>
-
-<details>
-<summary>ATEM Software Control - SuperSource art configuration</summary>
-
-![ATEM Software Control 01](assets/screenshots/screenshot-atem-software-control-13.png)
-</details>
   
 In ATEM Software Control:
 
@@ -569,6 +551,24 @@ In ATEM Software Control:
 
 > [!NOTE]
 > Select all Media Players, not just Media Player 1. Otherwise, Automate VX may produce an "object reference not set" error when the scenario is recalled.
+
+<details>
+<summary>ATEM Software Control - Media Pool</summary>
+
+![ATEM Software Control 01](assets/screenshots/screenshot-atem-software-control-11.png)
+</details>
+
+<details>
+<summary>ATEM Software Control - Media Pool routing</summary>
+
+![ATEM Software Control 01](assets/screenshots/screenshot-atem-software-control-12.png)
+</details>
+
+<details>
+<summary>ATEM Software Control - SuperSource art configuration</summary>
+
+![ATEM Software Control 01](assets/screenshots/screenshot-atem-software-control-13.png)
+</details>
 
 #### Configure the scenario in Automate VX
 
