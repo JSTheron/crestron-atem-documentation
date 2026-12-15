@@ -469,11 +469,11 @@ Displays the tracked speaker above two static camera images. The static cameras 
 
 This is useful when two cameras provide separate left and right room views instead of a single wide-angle room overview.
 
-| Box | Source | X | Y | Size |
-| --- | --- | ---: | ---: | ---: |
-| Box 2 (top centre) | Dynamic (initially Camera 1) | 0.00 | 4.50 | 0.50 |
-| Box 3 (bottom left) | Static – Camera 7 | -8.00 | -4.50 | 0.51 |
-| Box 4 (bottom right) | Static – Camera 8 | 8.00 | -4.50 | 0.51 |
+| Preview | Box | Source | X | Y | Size |
+| :---: | --- | --- | ---: | ---: | ---: |
+| <img src="assets/screenshots/E.png" alt="Layout E" width="80"> | Box 2 (top centre) | Dynamic (initially Camera 1) | 0.00 | 4.50 | 0.50 |
+| | Box 3 (bottom left) | Static – Camera 7 | -8.00 | -4.50 | 0.51 |
+| | Box 4 (bottom right) | Static – Camera 8 | 8.00 | -4.50 | 0.51 |
 
 #### `E_7.xml` and `E_8.xml` – Camera 7 and Camera 8 overrides
 
@@ -481,10 +481,10 @@ This is useful when two cameras provide separate left and right room views inste
 
 When either static camera is selected, disable the dynamic tracked-speaker box to prevent duplication. Both overrides display Camera 7 and Camera 8 below centre, using the same configuration. Alternatively, centre the two images vertically, as in layout B.
 
-| Box | Source | X | Y | Size |
-| --- | --- | ---: | ---: | ---: |
-| Box 3 (bottom left) | Static – Camera 7 | -8.00 | -4.50 | 0.51 |
-| Box 4 (bottom right) | Static – Camera 8 | 8.00 | -4.50 | 0.51 |
+| Preview | Box | Source | X | Y | Size |
+| :---: | --- | --- | ---: | ---: | ---: |
+| <img src="assets/screenshots/E_7.png" alt="Layout E_7" width="80"> | Box 3 (bottom left) | Static – Camera 7 | -8.00 | -4.50 | 0.51 |
+| | Box 4 (bottom right) | Static – Camera 8 | 8.00 | -4.50 | 0.51 |
 
 
 ## 6. ATEM setup scenarios
