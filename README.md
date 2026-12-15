@@ -39,12 +39,12 @@ Use a compatible ATEM switcher.
    1. Connect the ATEM to your PC or Automate VX via USB.
    2. Open **ATEM Setup** and configure the ATEM with a static or reserved IP address.
       <details>
-        <summary>ATEM Setup - Main Screen</summary>
+        <summary>MEDIA - ATEM Setup - Main Screen</summary>
    
         ![ATEM Setup Network](assets/screenshots/screenshot-atem-setup-01.png)
       </details>
       <details>
-        <summary>ATEM Setup - IP Configuration</summary>
+        <summary>MEDIA - ATEM Setup - IP Configuration</summary>
    
         ![ATEM Setup IP](assets/screenshots/screenshot-atem-setup-02.png)
       </details>
@@ -52,7 +52,7 @@ Use a compatible ATEM switcher.
 2. Reset ATEM Input and Output names.
    1. Open **ATEM Software Control**.
       <details>
-        <summary>ATEM Software Control - Main Screen</summary>
+        <summary>MEDIA - ATEM Software Control - Main Screen</summary>
    
         ![ATEM Software Control 01](assets/screenshots/screenshot-atem-software-control-01.png)
       </details>
@@ -60,14 +60,14 @@ Use a compatible ATEM switcher.
    2. Click the settings cog in the bottom-left corner, navigate to **Sources** and click **Reset** to restore the default source names.
    3. Under **Input**, verify that Input 1 is named `Camera 1`, Input 2 is named `Camera 2`, and so on.
       <details>
-        <summary>ATEM Software Control - Input Tab</summary>
+        <summary>MEDIA - ATEM Software Control - Input Tab</summary>
    
         ![ATEM Software Control 02](assets/screenshots/screenshot-atem-software-control-02.png)
       </details>
    
    4. Under **Output**, verify that the SuperSource is named `SuperSource`. If the ATEM has multiple SuperSources, rename `SuperSource 1` to `SuperSource`.
       <details>
-        <summary>ATEM Software Control - Output Tab</summary>
+        <summary>MEDIA - ATEM Software Control - Output Tab</summary>
    
         ![ATEM Setup Network](assets/screenshots/screenshot-atem-software-control-03.png)
       </details>
@@ -79,7 +79,7 @@ Use a compatible ATEM switcher.
    1. In the Automate VX web interface, open the **Advanced** tab.
 
       <details>
-        <summary>Automate VX Web UI - Advanced Tab</summary>
+        <summary>MEDIA - Automate VX Web UI - Advanced Tab</summary>
 
         ![Automate VX Web UI Advanced Tab](assets/screenshots/screenshot-automatevx-01.png)
       </details>
@@ -92,7 +92,7 @@ Use a compatible ATEM switcher.
    1. In the Automate VX web interface, open the **Cameras** tab.
 
       <details>
-        <summary>Automate VX Web UI - Cameras Tab</summary>
+        <summary>MEDIA - Automate VX Web UI - Cameras Tab</summary>
 
         ![Automate VX Web UI Cameras Tab](assets/screenshots/screenshot-automatevx-02.png)
       </details>
@@ -112,7 +112,7 @@ SuperSource is an ATEM input that composites up to four video windows, known as 
 - Preview changes to box position and size by viewing the video output of the ATEM switcher (HDMI or SDI output).
 
 <details>
-  <summary>ATEM Software Control - Palettes - SuperSource</summary>
+  <summary>MEDIA - ATEM Software Control - Palettes - SuperSource</summary>
 
   ![ATEM Software Control 04](assets/screenshots/screenshot-atem-software-control-04.png)
 </details>
@@ -129,19 +129,19 @@ SuperSource is an ATEM input that composites up to four video windows, known as 
 - **SuperSource:** Selects `SuperSource` on M/E 1. In the default full-screen layout, only Box 2 is enabled, so its source changes to `Camera 1`.
 - **Direct switching:** Selects `Camera 1` on the configured M/E output.
 <details>
-<summary>ATEM Software Control - SuperSource routed to output</summary>
+<summary>MEDIA - ATEM Software Control - SuperSource routed to output</summary>
 
 ![ATEM Software Control 08](assets/screenshots/screenshot-atem-software-control-05.png)
 </details>
 
 <details>
-<summary>ATEM Software Control - Camera 1 routed to Box 2 of the SuperSource</summary>
+<summary>MEDIA - ATEM Software Control - Camera 1 routed to Box 2 of the SuperSource</summary>
 
 ![ATEM Software Control 08](assets/screenshots/screenshot-atem-software-control-06.png)
 </details>
 
 <details>
-<summary>ATEM Software Control - Camera 1 routed to output</summary>
+<summary>MEDIA - ATEM Software Control - Camera 1 routed to output</summary>
 
 ![ATEM Software Control 08](assets/screenshots/screenshot-atem-software-control-07.png)
 </details>
@@ -154,7 +154,7 @@ SuperSource is an ATEM input that composites up to four video windows, known as 
 The number of Mix Effects (M/E) outputs depends on the ATEM model. For example, 2 M/E and 4 M/E models provide two and four M/E outputs respectively.
 
 <details>
-  <summary>ATEM Software Control - Example of a 2 M/E model</summary>
+  <summary>MEDIA - ATEM Software Control - Example of a 2 M/E model</summary>
 
   ![ATEM Software Control 08](assets/screenshots/screenshot-atem-software-control-08.png)
 </details>
@@ -188,13 +188,13 @@ One ATEM with four M/E outputs and four IV-SAM-VX2 units:
 | Feature | ATEM | Wirecast | Use case or limitation |
 | --- | --- | --- | --- |
 | Video latency | 0 ms | Approximately 400 ms | Local video feeds and self-view where latency is critical. |
-| Camera capacity | Up to 40 SDI cameras | Up to 7 SDI or 12 NDI cameras, plus 1 USB camera | Larger deployments. For SDI-based ATEM systems, a wide-angle USB camera such as the Huddly L1 requires an SDI alternative or USB-to-SDI conversion. |
-| Outputs | Multiple M/E outputs, model-dependent | Single output | One ATEM can feed multiple rooms. Only M/E 1 supports SuperSource layouts and scenarios through Automate VX. |
-| Multi-camera composition | Up to 4 cameras | Up to 12 cameras | Multi-camera layouts and scenarios, including PTZ overrides. ATEM Live View shows only the primary and secondary cameras for the selected virtual microphone; Wirecast's Z layout shows up to 12 cameras. |
+| Camera capacity | Up to 40 SDI cameras | Up to 7 SDI or 12 NDI cameras, plus 1 USB camera | Larger deployments.<br><br>For SDI-based ATEM systems, a wide-angle USB camera such as the Huddly L1 requires an SDI alternative or USB-to-SDI conversion. |
+| Outputs | Multiple M/E outputs, model-dependent | Single output | One ATEM can feed multiple rooms.<br><br>Only M/E 1 supports SuperSource layouts and scenarios through Automate VX. |
+| Multi-camera composition | Up to 4 cameras | Up to 12 cameras | Multi-camera layouts and scenarios, including PTZ overrides.<br><br>ATEM Live View shows only the primary and secondary cameras for the selected virtual microphone; Wirecast's Z layout shows up to 12 cameras. |
 | Video output preview | Physical HDMI or SDI monitor required | Preview within Wirecast | Camera verification during commissioning. |
 | Titling | Not supported by the integration | Up to 2 titles in Conversation Mode | Participant names from discussion systems and **Setup Titling** during commissioning to identify the active virtual microphone. |
-| Transitions | Cut only | Cut, fade/dissolve, wipe and motion effects | Alternative shot transitions. |
-| Non-camera sources | Physical ATEM inputs and Media Player graphics | Web pages, screen captures and other sources | Content triggered by a virtual microphone or scenario. The ATEM integration cannot directly switch to a web page or screen capture. These would have to come from a dedicated source via one of the SDI inputs. |
+| Transitions | Cut only | Cut, fade/dissolve, wipe and motion effects | Alternative shot transitions.<br><br>ATEM does not natively support transitions within a single SuperSource. It requires 3rd party software that triggers a macro function to simulate a transition by animating the boxes. This method is not compatible with Automate VX (VX does not recall macros when switching box inputs within the SuperSource). |
+| Non-camera sources | Physical ATEM inputs and Media Player graphics | Web pages, screen captures and other sources | Content triggered by a virtual microphone or scenario.<br><br>The ATEM integration cannot directly switch to a web page or screen capture. These would have to come from a dedicated source via one of the SDI inputs. |
 
 ## 4. Default ATEM layouts
 
@@ -203,7 +203,7 @@ Automate VX includes predefined ATEM layouts in `Layouts.xml` under the folder `
 The predefined layouts are ready to use out of the box. After [enabling ATEM](/README.md#13-configure-automate-vx) as a production switcher, simply recall layout A, B or C in Automate VX and start Autoswitch.
 
 <details>
-<summary>Example of the Layouts.xml file</summary>
+<summary>MEDIA - Example of the Layouts.xml file</summary>
 
 ```xml
 ﻿<?xml version="1.0" encoding="UTF-8"?>
@@ -395,6 +395,12 @@ You can replace the default layouts or add custom layouts using letters D–Y. L
 
 Automate VX parses each XML file and, if no errors are detected, adds its configuration to `Layouts.xml`.
 
+<details>
+<summary>MEDIA - ATEM Software Control - Exporting the XML file</summary>
+
+![ATEM Software Control 01](assets/screenshots/screenshot-atem-software-control-09.png)
+</details>
+
 ### 5.2. Edit a Conversation Mode or PTT layout
 
 Follow the [layout editing procedure](#51-edit-or-replace-a-layout), adding the suffix `_CONVERSATION` before the `.xml` extension (e.g. `A_CONVERSATION.xml`.
@@ -553,19 +559,19 @@ In ATEM Software Control:
 > Select all Media Players, not just Media Player 1. Otherwise, Automate VX may produce an "object reference not set" error when the scenario is recalled.
 
 <details>
-<summary>ATEM Software Control - Media Pool</summary>
+<summary>MEDIA - ATEM Software Control - Media Pool</summary>
 
 ![ATEM Software Control 01](assets/screenshots/screenshot-atem-software-control-11.png)
 </details>
 
 <details>
-<summary>ATEM Software Control - Media Pool routing</summary>
+<summary>MEDIA - ATEM Software Control - Media Pool routing</summary>
 
 ![ATEM Software Control 01](assets/screenshots/screenshot-atem-software-control-12.png)
 </details>
 
 <details>
-<summary>ATEM Software Control - SuperSource art configuration</summary>
+<summary>MEDIA - ATEM Software Control - SuperSource art configuration</summary>
 
 ![ATEM Software Control 01](assets/screenshots/screenshot-atem-software-control-13.png)
 </details>
@@ -573,7 +579,7 @@ In ATEM Software Control:
 #### Configure the scenario in Automate VX
 
 <details>
-<summary>Automate VX Web UI - Scenario Tab</summary>
+<summary>MEDIA - Automate VX Web UI - Scenario Tab</summary>
 
 ![Automate VX Web UI Scenario Tab](assets/screenshots/screenshot-automatevx-06.png)
 </details>
