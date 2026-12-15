@@ -385,12 +385,13 @@ You can replace the default layouts or add custom layouts using letters D–Y. L
 1. Recall the layout to be modified in the Automate VX web interface. This sends its SuperSource box configuration to the ATEM.
 2. In ATEM Software Control, navigate to **Palettes → SuperSource → Presets → Box Control**.
 3. Enable or disable the boxes as required and adjust their source, position and size.
-4. Select **File → Save As**.
-5. Enter a temporary file name, leave all items selected and click **Save**.
-6. In Windows File Explorer, rename the exported XML file to match the layout, e.g. `A.xml`.
-7. In the Automate VX web interface, click the settings cog and open the **General** tab.
-8. Click **Upload Layout** and select the XML file. The button displays the number of selected files.
-9. Click **Save Config** at the bottom of the page.
+4. Set **Palettes → SuperSource → Art → Place In** to **Background**. This will ensure that the setup image does not overlay the camera image when a layout is recalled (if using the [native ATEM setup scenarios](#61-option-1--native-atem-setup-scenarios) described later in this guide).
+5. Select **File → Save As**.
+6. Enter a temporary file name, leave all items selected and click **Save**.
+7. In Windows File Explorer, rename the exported XML file to match the layout, e.g. `A.xml`.
+8. In the Automate VX web interface, click the settings cog and open the **General** tab.
+9. Click **Upload Layout** and select the XML file. The button displays the number of selected files.
+10. Click **Save Config** at the bottom of the page.
 
 Automate VX parses each XML file and, if no errors are detected, adds its configuration to `Layouts.xml`.
 
@@ -409,7 +410,7 @@ The custom composition is recalled when two virtual microphones are active and C
 
 ### 5.3. Edit a camera-specific override
 
-Follow the [layout editing procedure](#51-edit-or-replace-a-layout), adding an underscore and camera number before the `.xml` extension (e.g. `A_1.xml` for Camera 1 in layout A).
+Follow the [layout editing procedure](#51-edit-or-replace-a-layout), adding an underscore and camera number before the `.xml` extension (e.g. `B_1.xml` for Camera 1 in layout B).
 
 #### Example: change the static presenter camera in layout B
 
@@ -434,7 +435,7 @@ When Camera 1 is selected, Camera 6 appears on the left and Camera 1 on the righ
 
 ### 5.5. SuperSource art and setup scenarios
 
-When using [native ATEM setup scenarios](#61-option-1--native-atem-setup-scenarios), set **Palettes → SuperSource → Art → Place In** to **Background** in all normal layouts, so the setup image does not overlay the camera image when a normal layout is recalled.
+When using [native ATEM setup scenarios](#61-option-1--native-atem-setup-scenarios), set **Palettes → SuperSource → Art → Place In** to **Background** in all layouts, so the setup image does not overlay the camera image when a layout is recalled.
 
 ### 5.6. Example D – Tracked speaker and room overview
 
