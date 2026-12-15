@@ -516,6 +516,11 @@ The Media Pool contents are lost when the ATEM reboots. A 3rd party utility call
 
 #### Install and configure Room Setup Loader
 
+<a href="https://github.com/JSTheron/RoomSetupLoader/releases">
+  <img src="https://github.com/JSTheron/RoomSetupLoader/blob/main/assets/Angular%20RSL%20Upload%20Icon.png" alt="Logo" width="150" height="150">
+</a>
+
+
 1. Download [Room Setup Loader](https://github.com/JSTheron/RoomSetupLoader) to the administrator account on Automate VX.
 2. Run the installer and enter the ATEM IP address.
 3. Configure the image folder and file name prefix, or accept the defaults:
