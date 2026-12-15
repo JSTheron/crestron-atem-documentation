@@ -301,7 +301,7 @@ The tables from section [4.2](#42-layout-a--full-screen) onward describe the pre
 There is also a ZIP file for each layout which contains:
 
 - `.xml` – configuration sent by Automate VX to the ATEM.
-- `.txt` – configuration that can be pasted into the [H2R ATEM layout builder](https://layouts.heretorecord.com/build/) to preview the layout without a connected ATEM.
+- `.txt` – configuration that can be pasted into the [H2R ATEM layout builder](https://layouts.heretorecord.com/build/) to preview the layout without a connected ATEM.<br>You can also use this file to create a macro on your ATEM unit that will configure the SuperSource for you. See [H2R instructions](https://layouts.heretorecord.com/docs/use-with/atem/) for more detail.
 - `.png` – image of the H2R preview.
 
 ### 4.2. Layout A – Full-screen
