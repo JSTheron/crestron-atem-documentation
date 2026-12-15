@@ -548,10 +548,10 @@ In ATEM Software Control:
 4. Select **File → Save As**, then click **Select None**.
 5. Select **SuperSource** and **all Media Players**, then save the XML file.
 
-   > [!IMPORTANT]
-   > Select all Media Players, not just Media Player 1. Otherwise, Automate VX may produce an "object reference not set" error when the scenario is recalled.
+> [!NOTE]
+> Select all Media Players, not just Media Player 1. Otherwise, Automate VX may produce an "object reference not set" error when the scenario is recalled.
 
-6. Rename the XML file in Windows File Explorer to match the scenario name, without spaces (e.g. `Setup1.xml`).
+6. Rename the XML file in Windows File Explorer to match the scenario name, without spaces (e.g. `Setup_01.xml`).
 
 #### Configure the scenario in Automate VX
 
