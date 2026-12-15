@@ -528,7 +528,7 @@ The Media Pool contents are lost when the ATEM reboots. A 3rd party utility call
    - Image resolution must match the ATEM output resolution, e.g. 1920 × 1080 pixels.
 5. Log in to the administrator account again or reboot into the Automate VX user account to trigger the image upload.
 
-If the images are not uploaded, check the log files in `%PROGRAMDATA%`. A new log is generated each time the application runs and identifies issues such as missing images or unsuccessful ATEM connections.
+If the images are not uploaded, type `%PROGRAMDATA%\Room Setup Loader\Logs` into the start menu and press enter. This will open the logs folder. A new log is generated each time the application runs and identifies issues such as missing images or unsuccessful ATEM connections.
 
 #### Configure SuperSource and export the scenario
 
